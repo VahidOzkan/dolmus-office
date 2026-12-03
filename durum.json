@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-03T12:38+03:00",
+ "guncelleme": "2026-12-03T16:42+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: cevaplar ve görev seçimi",
-   "zaman": "2026-12-03T12:38+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-03T10:22+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-03T10:45+03:00"
+   "durum": "Çalışıyor",
+   "is": "Duraklatma menüsü",
+   "zaman": "2026-12-03T16:42+03:00"
   },
   {
    "id": "sanat",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-03T16:42+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Çalışıyor",
+   "is": "Duraklatma menüsü"
+  },
   {
    "zaman": "2026-12-03T12:38+03:00",
    "ad": "Koordinatör",
