@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-03T10:42+03:00",
+ "guncelleme": "2026-12-03T10:45+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Arayüz: menü ekranları",
-   "zaman": "2026-12-03T10:42+03:00"
+   "durum": "Bekliyor",
+   "is": "Arayüz: tasarım kararları (A-005..007)",
+   "zaman": "2026-12-03T10:45+03:00"
   },
   {
    "id": "sanat",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-03T10:45+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Bekliyor",
+   "is": "Arayüz: tasarım kararları (A-005..007)"
+  },
   {
    "zaman": "2026-12-03T10:42+03:00",
    "ad": "Arayüzcü",
