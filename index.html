@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dolmuş Ofis — Ajanlar canlı</title>
+<style>
+  :root {
+    --zemin: #1d2230; --duvar: #2a3142; --masa: #8a6a4a; --masa-k: #6e523a;
+    --yazi: #eef1f6; --soluk: #9aa3b5; --yesil: #3ddc84; --sari: #ffc93c; --gri: #6b7385;
+    --mavi: #2f78d8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--zemin); color: var(--yazi); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 16px 16px 8px; background: linear-gradient(180deg, var(--duvar), var(--zemin)); }
+  h1 { margin: 0; font-size: 22px; letter-spacing: .2px; }
+  h1 .tabela { display: inline-block; background: var(--mavi); color: #fff; padding: 2px 8px; border-radius: 6px; font-size: 13px; vertical-align: middle; margin-left: 6px; }
+  .alt { color: var(--soluk); font-size: 13px; margin-top: 6px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .canli { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
+  .canli i { width: 9px; height: 9px; border-radius: 50%; background: var(--gri); display: inline-block; }
+  .canli.acik i { background: var(--yesil); box-shadow: 0 0 0 0 rgba(61,220,132,.7); animation: nabiz 1.6s infinite; }
+  @keyframes nabiz { 70% { box-shadow: 0 0 0 9px rgba(61,220,132,0); } 100% { box-shadow: 0 0 0 0 rgba(61,220,132,0); } }
+
+  .ofis {
+    margin: 8px 12px 16px; padding: 14px; border-radius: 14px;
+    background:
+      repeating-linear-gradient(0deg, rgba(255,255,255,.025) 0 2px, transparent 2px 46px),
+      repeating-linear-gradient(90deg, rgba(255,255,255,.025) 0 2px, transparent 2px 46px),
+      #262c3b;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px;
+  }
+  .masa { position: relative; padding: 10px 8px 10px; border-radius: 12px; background: rgba(0,0,0,.18); display: grid; justify-items: center; gap: 6px; text-align: center; min-height: 196px; }
+  .masa.lider { grid-column: 1 / -1; min-height: 0; grid-template-columns: auto 1fr; justify-items: start; text-align: left; align-items: center; column-gap: 16px; }
+  .masa.lider .sahne { grid-row: span 3; }
+  .sahne { position: relative; width: 112px; height: 92px; }
+  /* masa ve ekran */
+  .tabla { position: absolute; left: 6px; right: 6px; bottom: 10px; height: 14px; background: var(--masa); border-radius: 3px; box-shadow: 0 4px 0 var(--masa-k); }
+  .ayak { position: absolute; bottom: 0; width: 6px; height: 12px; background: var(--masa-k); }
+  .ayak.s { left: 14px; } .ayak.g { right: 14px; }
+  .ekran { position: absolute; right: 14px; bottom: 24px; width: 40px; height: 28px; background: #101420; border: 3px solid #3a4257; border-radius: 4px; }
+  .ekran::after { content: ""; position: absolute; left: 50%; bottom: -9px; width: 6px; height: 6px; margin-left: -3px; background: #3a4257; }
+  .calisiyor .ekran { background: #0e2a1c; box-shadow: 0 0 14px rgba(61,220,132,.45); }
+  .calisiyor .ekran i { position: absolute; left: 4px; height: 3px; background: var(--yesil); border-radius: 2px; animation: kod 1.4s steps(4) infinite; }
+  .calisiyor .ekran i:nth-child(1) { top: 4px; width: 22px; } .calisiyor .ekran i:nth-child(2) { top: 10px; width: 14px; animation-delay: .3s; } .calisiyor .ekran i:nth-child(3) { top: 16px; width: 26px; animation-delay: .6s; }
+  @keyframes kod { 0% { opacity: .2; } 50% { opacity: 1; } 100% { opacity: .4; } }
+  .kupa { position: absolute; left: 18px; bottom: 24px; width: 9px; height: 10px; background: #eee; border-radius: 0 0 3px 3px; }
+  /* karakter */
+  .kisi { position: absolute; left: 30px; bottom: 22px; width: 34px; height: 58px; transform-origin: bottom center; }
+  .kisi .bas { position: absolute; left: 6px; top: 0; width: 22px; height: 22px; border-radius: 50%; background: #f1c9a5; border: 2px solid #1b1b1b; }
+  .kisi .sac { position: absolute; left: 5px; top: -1px; width: 24px; height: 10px; border-radius: 12px 12px 4px 4px; }
+  .kisi .goz { position: absolute; top: 9px; width: 3px; height: 4px; background: #1b1b1b; border-radius: 2px; }
+  .kisi .goz.s { left: 12px; } .kisi .goz.g { left: 19px; }
+  .kisi .govde { position: absolute; left: 2px; top: 22px; width: 30px; height: 26px; border-radius: 12px 12px 6px 6px; border: 2px solid #1b1b1b; }
+  .kisi .kol { position: absolute; top: 28px; width: 9px; height: 16px; border-radius: 5px; border: 2px solid #1b1b1b; }
+  .kisi .kol.s { left: -4px; } .kisi .kol.g { right: -4px; }
+  .calisiyor .kisi .kol { animation: tus .35s ease-in-out infinite alternate; }
+  .calisiyor .kisi .kol.g { animation-delay: .17s; }
+  @keyframes tus { from { transform: translateY(0); } to { transform: translateY(-3px); } }
+  .calisiyor .kisi { animation: odak 2.8s ease-in-out infinite; }
+  @keyframes odak { 50% { transform: rotate(3deg); } }
+  .bosta .kisi { transform: rotate(-8deg); opacity: .75; }
+  .bosta .kisi .goz { height: 1px; top: 11px; }
+  .bekliyor .kisi { animation: zipla 1.2s ease-in-out infinite; }
+  @keyframes zipla { 50% { transform: translateY(-4px); } }
+  /* baloncuk */
+  .balon { position: absolute; left: 50px; top: -6px; min-width: 22px; padding: 2px 6px; border-radius: 10px; font-size: 12px; font-weight: 700; background: #fff; color: #1b1b1b; }
+  .balon::after { content: ""; position: absolute; left: 4px; bottom: -5px; border: 5px solid transparent; border-top-color: #fff; border-bottom: 0; }
+  .bosta .balon { background: transparent; color: var(--soluk); font-weight: 400; }
+  .bosta .balon::after { display: none; }
+  .bekliyor .balon { background: var(--sari); } .bekliyor .balon::after { border-top-color: var(--sari); }
+  .ad { font-weight: 700; font-size: 15px; }
+  .rozet { font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; display: inline-block; }
+  .calisiyor .rozet { color: var(--yesil); } .bekliyor .rozet { color: var(--sari); } .bosta .rozet { color: var(--gri); }
+  .is { font-size: 12.5px; color: var(--soluk); line-height: 1.35; max-width: 100%; overflow-wrap: anywhere; }
+  .calisiyor .is { color: var(--yazi); }
+  .saat { font-size: 11px; color: var(--gri); }
+
+  section.akis { margin: 0 12px 24px; padding: 12px 14px; background: #232938; border-radius: 14px; }
+  section.akis h2 { font-size: 15px; margin: 0 0 8px; }
+  .olay { display: grid; grid-template-columns: 52px 1fr; gap: 8px; padding: 6px 0; border-top: 1px solid rgba(255,255,255,.06); font-size: 13px; }
+  .olay:first-of-type { border-top: 0; }
+  .olay .z { color: var(--gri); font-variant-numeric: tabular-nums; }
+  .olay b { font-weight: 600; }
+  .bos { color: var(--soluk); font-size: 13px; }
+  footer { color: var(--gri); font-size: 12px; padding: 0 16px 24px; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Dolmuş Ofis <span class="tabela">K.ÖREN - OSTİM</span></h1>
+  <div class="alt">
+    <span class="canli" id="canli"><i></i><span id="canli-yazi">Bağlanıyor…</span></span>
+    <span id="guncel">—</span>
+  </div>
+</header>
+
+<main class="ofis" id="ofis" aria-live="polite"></main>
+
+<section class="akis">
+  <h2>Son olaylar</h2>
+  <div id="olaylar"><p class="bos">Henüz olay yok.</p></div>
+</section>
+
+<footer>Sayfa her 15 saniyede kendini yeniler. Ajanlar bulutta çalışır; bilgisayarın kapalı olsa da burası güncellenir.</footer>
+
+<script>
+const RENK = {
+  "koordinator": ["#c0392b", "#3b2314"], "oyun-yonetmeni": ["#8e44ad", "#111"], "mimar": ["#2c3e50", "#6d4c2f"],
+  "oynanis": ["#e67e22", "#2b1a0e"], "arayuz": ["#16a085", "#5a3a1a"], "sanat": ["#d35400", "#b03a2e"],
+  "test": ["#27ae60", "#222"], "performans": ["#2980b9", "#7a5230"], "kod-inceleyici": ["#7f8c8d", "#ddd"]
+};
+const KOD = { "Çalışıyor": "calisiyor", "Bekliyor": "bekliyor" };
+
+function saat(iso) {
+  if (!iso) return "";
+  const d = new Date(iso);
+  if (isNaN(d)) return "";
+  return d.toLocaleString("tr-TR", { timeZone: "Europe/Istanbul", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+}
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+function kisi(id) {
+  const [govde, sac] = RENK[id] || ["#7f8c8d", "#333"];
+  const k = el("div", "kisi");
+  const bas = el("div", "bas"); const s = el("div", "sac"); s.style.background = sac;
+  const g1 = el("div", "goz s"), g2 = el("div", "goz g");
+  const gv = el("div", "govde"); gv.style.background = govde;
+  const k1 = el("div", "kol s"), k2 = el("div", "kol g"); k1.style.background = k2.style.background = govde;
+  k.append(k1, gv, k2, bas, s, g1, g2);
+  return k;
+}
+function masa(a) {
+  const durum = KOD[a.durum] || "bosta";
+  const m = el("article", "masa " + durum + (a.id === "koordinator" ? " lider" : ""));
+  const sahne = el("div", "sahne");
+  const ekran = el("div", "ekran"); ekran.append(el("i"), el("i"), el("i"));
+  sahne.append(el("div", "ayak s"), el("div", "ayak g"), el("div", "tabla"), el("div", "kupa"), ekran, kisi(a.id));
+  sahne.append(el("div", "balon", durum === "calisiyor" ? "…" : durum === "bekliyor" ? "?" : "z z"));
+  m.append(sahne, el("div", "ad", a.ad));
+  const rz = el("div"); rz.append(el("span", "rozet", a.durum)); m.append(rz);
+  m.append(el("div", "is", a.is || (durum === "bosta" ? "Yeni iş bekliyor" : "")));
+  if (a.zaman) m.append(el("div", "saat", saat(a.zaman)));
+  return m;
+}
+async function yukle() {
+  try {
+    const r = await fetch("durum.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    const v = await r.json();
+    const ofis = document.getElementById("ofis");
+    ofis.replaceChildren(...(v.ajanlar || []).map(masa));
+    const calisan = (v.ajanlar || []).filter((a) => a.durum === "Çalışıyor").length;
+    const c = document.getElementById("canli");
+    c.classList.toggle("acik", calisan > 0);
+    document.getElementById("canli-yazi").textContent = calisan > 0 ? calisan + " ajan şu an çalışıyor" : "Şu an çalışan yok";
+    document.getElementById("guncel").textContent = "Son güncelleme: " + (saat(v.guncelleme) || "—");
+    const ol = document.getElementById("olaylar");
+    const liste = (v.olaylar || []).slice(0, 30);
+    if (!liste.length) { ol.replaceChildren(el("p", "bos", "Henüz olay yok.")); return; }
+    ol.replaceChildren(...liste.map((o) => {
+      const s = el("div", "olay");
+      const z = el("div", "z", saat(o.zaman).split(" ").pop());
+      const t = el("div");
+      t.append(el("b", null, o.ad), document.createTextNode(" · " + o.durum + (o.is ? " — " + o.is : "")));
+      s.append(z, t);
+      return s;
+    }));
+  } catch (e) {
+    document.getElementById("canli-yazi").textContent = "Durum okunamadı, tekrar deneniyor";
+  }
+}
+yukle();
+setInterval(() => { if (!document.hidden) yukle(); }, 15000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) yukle(); });
+</script>
+</body>
+</html>
