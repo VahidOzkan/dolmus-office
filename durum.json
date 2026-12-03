@@ -1,0 +1,76 @@
+{
+ "guncelleme": "2026-12-03T08:44+03:00",
+ "ajanlar": [
+  {
+   "id": "koordinator",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "Canlı ofis sayfasını kuruyor",
+   "zaman": "2026-12-03T08:44+03:00"
+  },
+  {
+   "id": "oyun-yonetmeni",
+   "ad": "Oyun Yönetmeni",
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-02T11:29+03:00"
+  },
+  {
+   "id": "mimar",
+   "ad": "Mimar",
+   "durum": "Boşta",
+   "is": "",
+   "zaman": ""
+  },
+  {
+   "id": "oynanis",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-02T10:42+03:00"
+  },
+  {
+   "id": "arayuz",
+   "ad": "Arayüzcü",
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-02T23:01+03:00"
+  },
+  {
+   "id": "sanat",
+   "ad": "Sanatçı",
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-02T23:45+03:00"
+  },
+  {
+   "id": "test",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": "",
+   "zaman": ""
+  },
+  {
+   "id": "performans",
+   "ad": "Performanscı",
+   "durum": "Boşta",
+   "is": "",
+   "zaman": ""
+  },
+  {
+   "id": "kod-inceleyici",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-02T23:45+03:00"
+  }
+ ],
+ "olaylar": [
+  {
+   "zaman": "2026-12-03T08:44+03:00",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "Canlı ofis sayfasını kuruyor"
+  }
+ ]
+}
