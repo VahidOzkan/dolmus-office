@@ -39,9 +39,9 @@
   {
    "id": "sanat",
    "ad": "Sanatçı",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-02T23:45+03:00"
+   "durum": "Çalışıyor",
+   "is": "Düşüş ve çarpma efektleri",
+   "zaman": "2026-12-03T08:59+03:00"
   },
   {
    "id": "test",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-03T08:59+03:00",
+   "ad": "Sanatçı",
+   "durum": "Çalışıyor",
+   "is": "Düşüş ve çarpma efektleri"
+  },
   {
    "zaman": "2026-12-03T08:59+03:00",
    "ad": "Koordinatör",
