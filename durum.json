@@ -32,8 +32,8 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Bekliyor",
-   "is": "Arayüz: tasarım kararları (A-005..007)",
+   "durum": "Boşta",
+   "is": "",
    "zaman": "2026-12-03T10:45+03:00"
   },
   {
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-03T10:45+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-03T10:45+03:00",
    "ad": "Arayüzcü",
