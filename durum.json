@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-03T10:12+03:00",
+ "guncelleme": "2026-12-03T10:24+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Tur planlama",
-   "zaman": "2026-12-03T09:39+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-03T10:22+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -27,7 +27,7 @@
    "ad": "Oynanışçı",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-02T10:42+03:00"
+   "zaman": "2026-12-03T10:22+03:00"
   },
   {
    "id": "arayuz",
@@ -39,9 +39,9 @@
   {
    "id": "sanat",
    "ad": "Sanatçı",
-   "durum": "Çalışıyor",
-   "is": "Şehir: binalar ve tabelalar",
-   "zaman": "2026-12-03T10:12+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-03T10:24+03:00"
   },
   {
    "id": "test",
@@ -62,10 +62,16 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-02T23:45+03:00"
+   "zaman": "2026-12-03T10:22+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-03T10:24+03:00",
+   "ad": "Sanatçı",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-03T10:12+03:00",
    "ad": "Sanatçı",
