@@ -1,0 +1,27 @@
+# Uygulama Ofisi botu: her 5 dakikada bir Vahid'in Telegram cevaplarını okur,
+# kaydeder ve sıradaki soruyu gönderir. Anahtar: depo ayarı Secrets → TELEGRAM_BOT_TOKEN.
+name: Telegram dinleyici
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: telegram
+  cancel-in-progress: false
+jobs:
+  dinle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cevapları oku, sıradaki soruyu gönder
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          OFIS_DIZIN: ${{ github.workspace }}
+        run: |
+          git config user.name "Uygulama Ofisi"
+          git config user.email "ofis@users.noreply.github.com"
+          if [ -z "$TELEGRAM_BOT_TOKEN" ]; then echo "TELEGRAM_BOT_TOKEN eklenmemiş"; exit 0; fi
+          python3 telegram/telegram.py dinle
