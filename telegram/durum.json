@@ -1,13 +1,6 @@
 {
  "chat_id": 1583012269,
- "offset": 912115341,
- "aktif": {
-  "no": "D-02",
-  "secenekler": [
-   "Geldi ✅",
-   "Gelmedi"
-  ],
-  "mesaj": 43
- },
+ "offset": 912115342,
+ "aktif": null,
  "kuyruk": []
 }

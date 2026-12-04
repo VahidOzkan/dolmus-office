@@ -39,6 +39,12 @@
   "no": "D-01",
   "cevap": "Bastım 👍",
   "zaman": 1796364381,
-  "islendi": false
+  "islendi": true
+ },
+ {
+  "no": "D-02",
+  "cevap": "Geldi ✅",
+  "zaman": 1796364481,
+  "islendi": true
  }
 ]
