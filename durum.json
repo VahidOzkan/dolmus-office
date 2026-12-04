@@ -61,11 +61,17 @@
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
-   "is": "Durak modeli incelemesi",
+   "is": "T-21 durak incelemesi",
    "zaman": "2026-12-04T12:45+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-04T12:45+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-21 durak incelemesi"
+  },
   {
    "zaman": "2026-12-04T12:45+03:00",
    "ad": "Testçi",
