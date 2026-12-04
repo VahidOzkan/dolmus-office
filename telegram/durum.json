@@ -9,5 +9,14 @@
   ],
   "mesaj": 40
  },
- "kuyruk": []
+ "kuyruk": [
+  {
+   "no": "D-02",
+   "metin": "Deneme 2: Sıradaki soru dinleyiciyle geldi mi?",
+   "secenekler": [
+    "Geldi ✅",
+    "Gelmedi"
+   ]
+  }
+ ]
 }
