@@ -1,22 +1,13 @@
 {
  "chat_id": 1583012269,
- "offset": 912115340,
+ "offset": 912115341,
  "aktif": {
-  "no": "D-01",
+  "no": "D-02",
   "secenekler": [
-   "Bastım 👍",
-   "Tekrar dene"
+   "Geldi ✅",
+   "Gelmedi"
   ],
-  "mesaj": 40
+  "mesaj": 43
  },
- "kuyruk": [
-  {
-   "no": "D-02",
-   "metin": "Deneme 2: Sıradaki soru dinleyiciyle geldi mi?",
-   "secenekler": [
-    "Geldi ✅",
-    "Gelmedi"
-   ]
-  }
- ]
+ "kuyruk": []
 }
