@@ -1,6 +1,13 @@
 {
  "chat_id": 1583012269,
  "offset": 912115340,
- "aktif": null,
+ "aktif": {
+  "no": "D-01",
+  "secenekler": [
+   "Bastım 👍",
+   "Tekrar dene"
+  ],
+  "mesaj": 40
+ },
  "kuyruk": []
 }
