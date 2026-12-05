@@ -39,9 +39,9 @@
   {
    "id": "sanat",
    "ad": "Sanatçı",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-04T12:48+03:00"
+   "durum": "Çalışıyor",
+   "is": "Koltuk modeli malzeme düzeltmesi",
+   "zaman": "2026-12-05T12:38+03:00"
   },
   {
    "id": "test",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-05T12:38+03:00",
+   "ad": "Sanatçı",
+   "durum": "Çalışıyor",
+   "is": "Koltuk modeli malzeme düzeltmesi"
+  },
   {
    "zaman": "2026-12-05T12:38+03:00",
    "ad": "Koordinatör",
