@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Testler",
-   "zaman": "2026-12-05T12:39+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-05T12:41+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-05T12:41+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-05T12:41+03:00",
    "ad": "Sanatçı",
