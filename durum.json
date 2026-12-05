@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T21:48+03:00",
+ "guncelleme": "2026-12-05T21:49+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "T-21: testler",
-   "zaman": "2026-12-05T21:48+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-05T21:49+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-05T21:49+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-05T21:48+03:00",
    "ad": "Testçi",
