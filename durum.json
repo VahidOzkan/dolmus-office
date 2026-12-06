@@ -68,6 +68,12 @@
  "olaylar": [
   {
    "zaman": "2026-12-06T21:42+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-06T21:42+03:00",
    "ad": "Testçi",
    "durum": "Boşta",
    "is": ""
@@ -419,12 +425,6 @@
    "ad": "Sanatçı",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-03T10:12+03:00",
-   "ad": "Sanatçı",
-   "durum": "Çalışıyor",
-   "is": "Şehir: binalar ve tabelalar"
   }
  ]
 }
