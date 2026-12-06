@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-06T12:43+03:00"
+   "durum": "Çalışıyor",
+   "is": "Lamba modeli incelemesi",
+   "zaman": "2026-12-06T21:41+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-06T21:41+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "Lamba modeli incelemesi"
+  },
   {
    "zaman": "2026-12-06T21:41+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Sanatçı",
    "durum": "Çalışıyor",
    "is": "Düşüş ve çarpma efektleri"
-  },
-  {
-   "zaman": "2026-12-03T08:59+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Efektler işini dağıtıyor"
   }
  ]
 }
