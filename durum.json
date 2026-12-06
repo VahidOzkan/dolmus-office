@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-21 ağaç modeli incelemesi",
-   "zaman": "2026-12-06T12:40+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-06T12:43+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-06T12:43+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-06T12:43+03:00",
    "ad": "Sanatçı",
