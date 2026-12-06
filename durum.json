@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T21:38+03:00",
+ "guncelleme": "2026-12-06T21:39+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -39,9 +39,9 @@
   {
    "id": "sanat",
    "ad": "Sanatçı",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-06T12:43+03:00"
+   "durum": "Çalışıyor",
+   "is": "Sokak lambası modeli",
+   "zaman": "2026-12-06T21:39+03:00"
   },
   {
    "id": "test",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-06T21:39+03:00",
+   "ad": "Sanatçı",
+   "durum": "Çalışıyor",
+   "is": "Sokak lambası modeli"
+  },
   {
    "zaman": "2026-12-06T21:38+03:00",
    "ad": "Koordinatör",
