@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T21:49+03:00",
+ "guncelleme": "2026-12-07T21:53+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "10 bot testi",
-   "zaman": "2026-12-07T21:48+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-07T21:53+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-07T21:53+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-07T21:49+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
    "is": "Oyun turu: görev seçimi"
-  },
-  {
-   "zaman": "2026-12-04T16:42+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "İlk açılış rehberi"
   }
  ]
 }
