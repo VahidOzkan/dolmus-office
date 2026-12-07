@@ -46,5 +46,11 @@
   "cevap": "Geldi ✅",
   "zaman": 1796364481,
   "islendi": true
+ },
+ {
+  "no": "A-008",
+  "cevap": "Ayarlar'da 'Rehberi tekrar göster'",
+  "zaman": 1796619604,
+  "islendi": false
  }
 ]

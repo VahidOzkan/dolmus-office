@@ -153,6 +153,10 @@ def cevaplar(bekle: int = 0) -> list:
         ayar = _ayar()
         aktif = ayar.get("aktif")
         no = aktif["no"] if aktif else "genel"
+        if not aktif:   # aynı düğmeye art arda basmaları yok say
+            onceki = (json.loads(CEVAPLAR.read_text(encoding="utf-8")) if CEVAPLAR.exists() else []) + yeni
+            if onceki and onceki[-1]["cevap"] == metin and m["date"] - onceki[-1]["zaman"] < 600:
+                continue
         yeni.append({"no": no, "cevap": metin, "zaman": m["date"], "islendi": False})
         if aktif:
             ayar["aktif"] = None
