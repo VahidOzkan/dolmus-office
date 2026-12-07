@@ -27,7 +27,7 @@
    "ad": "Oynanışçı",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-07T12:47+03:00"
+   "zaman": "2026-12-07T21:53+03:00"
   },
   {
    "id": "arayuz",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-07T21:53+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-07T21:53+03:00",
    "ad": "Sanatçı",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-25 inceleme"
-  },
-  {
-   "zaman": "2026-12-05T12:39+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Testler"
   }
  ]
 }
