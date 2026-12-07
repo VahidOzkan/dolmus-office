@@ -62,10 +62,16 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-07T21:49+03:00"
+   "zaman": "2026-12-07T21:54+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-07T21:54+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-07T21:54+03:00",
    "ad": "Testçi",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-05T12:41+03:00",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-05T12:41+03:00",
-   "ad": "Sanatçı",
    "durum": "Boşta",
    "is": ""
   }
