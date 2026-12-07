@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T21:53+03:00",
+ "guncelleme": "2026-12-07T21:54+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -48,7 +48,7 @@
    "ad": "Testçi",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-07T21:53+03:00"
+   "zaman": "2026-12-07T21:54+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-07T21:54+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-07T21:53+03:00",
    "ad": "Oyun Yönetmeni",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-05T12:41+03:00",
    "ad": "Sanatçı",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-05T12:40+03:00",
-   "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
   }
