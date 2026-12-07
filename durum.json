@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T21:47+03:00",
+ "guncelleme": "2026-12-07T21:48+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-07T12:47+03:00"
+   "durum": "Çalışıyor",
+   "is": "10 bot testi",
+   "zaman": "2026-12-07T21:48+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-07T21:48+03:00",
+   "ad": "Testçi",
+   "durum": "Çalışıyor",
+   "is": "10 bot testi"
+  },
   {
    "zaman": "2026-12-07T21:47+03:00",
    "ad": "Kod İnceleyici",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-04T12:48+03:00",
    "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-04T12:48+03:00",
-   "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
   }
