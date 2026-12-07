@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T21:48+03:00",
+ "guncelleme": "2026-12-07T21:49+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-21 pervaz incelemesi",
-   "zaman": "2026-12-07T21:47+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-07T21:49+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-07T21:49+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-07T21:48+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "İlk açılış rehberi"
-  },
-  {
-   "zaman": "2026-12-04T12:48+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
