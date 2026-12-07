@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T23:24+03:00",
+ "guncelleme": "2026-12-07T23:25+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -27,14 +27,14 @@
    "ad": "Oynanışçı",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-07T23:24+03:00"
+   "zaman": "2026-12-07T23:11+03:00"
   },
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-07T23:09+03:00"
+   "zaman": "2026-12-07T23:25+03:00"
   },
   {
    "id": "sanat",
@@ -67,52 +67,10 @@
  ],
  "olaylar": [
   {
-   "zaman": "2026-12-07T23:24+03:00",
-   "ad": "Testçi",
+   "zaman": "2026-12-07T23:25+03:00",
+   "ad": "Arayüzcü",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-07T23:24+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-07T23:24+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-07T23:23+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-07T23:23+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "fx.gd font incelemesi"
-  },
-  {
-   "zaman": "2026-12-07T23:23+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "Efekt yazı tipi incelemesi"
-  },
-  {
-   "zaman": "2026-12-07T23:23+03:00",
-   "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-07T23:17+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Bot testleri"
   },
   {
    "zaman": "2026-12-07T23:15+03:00",
@@ -425,6 +383,48 @@
    "ad": "Arayüzcü",
    "durum": "Boşta",
    "is": ""
+  },
+  {
+   "zaman": "2026-12-06T16:42+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Çalışıyor",
+   "is": "Arayüz: sonuç ekranı"
+  },
+  {
+   "zaman": "2026-12-06T12:43+03:00",
+   "ad": "Koordinatör",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-06T12:43+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-06T12:43+03:00",
+   "ad": "Sanatçı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-06T12:40+03:00",
+   "ad": "Sanatçı",
+   "durum": "Çalışıyor",
+   "is": "T-21 ağaç modeli"
+  },
+  {
+   "zaman": "2026-12-06T12:40+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-21 ağaç modeli incelemesi"
+  },
+  {
+   "zaman": "2026-12-06T12:38+03:00",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: görev seçimi"
   }
  ]
 }
