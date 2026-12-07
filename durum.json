@@ -13,7 +13,7 @@
    "ad": "Oyun Yönetmeni",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-02T11:29+03:00"
+   "zaman": "2026-12-07T21:53+03:00"
   },
   {
    "id": "mimar",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-07T21:53+03:00",
+   "ad": "Oyun Yönetmeni",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-07T21:53+03:00",
    "ad": "Oynanışçı",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-05T12:40+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-25 inceleme"
   }
  ]
 }
