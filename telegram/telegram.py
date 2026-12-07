@@ -22,6 +22,7 @@ import urllib.parse
 import urllib.request
 
 import subprocess
+import time
 
 KOK = pathlib.Path(__file__).resolve().parent.parent
 # Soru sırası ve cevaplar, herkese açık dolmus-office deposunda tutulur: orada GitHub Actions her
@@ -60,22 +61,22 @@ def _kaydet(yol: pathlib.Path, veri) -> None:
     yol.write_text(json.dumps(veri, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def _api(metot: str, **param):
+def _api(metot: str, _sure: int = 20, **param):
     anahtar = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if not anahtar:
         raise RuntimeError("TELEGRAM_BOT_TOKEN tanımlı değil")
     veri = urllib.parse.urlencode({k: (json.dumps(v) if isinstance(v, (dict, list)) else v) for k, v in param.items()}).encode()
     istek = urllib.request.Request(f"https://api.telegram.org/bot{anahtar}/{metot}", data=veri)
-    with urllib.request.urlopen(istek, timeout=20) as yanit:
+    with urllib.request.urlopen(istek, timeout=_sure) as yanit:
         sonuc = json.loads(yanit.read().decode())
     if not sonuc.get("ok"):
         raise RuntimeError(sonuc.get("description", "Telegram hatası"))
     return sonuc["result"]
 
 
-def _guncellemeler() -> list:
+def _guncellemeler(bekle: int = 0) -> list:
     ayar = _ayar()
-    sonuc = _api("getUpdates", offset=ayar.get("offset", 0), timeout=0)
+    sonuc = _api("getUpdates", _sure=bekle + 20, offset=ayar.get("offset", 0), timeout=bekle)
     if sonuc:
         ayar["offset"] = sonuc[-1]["update_id"] + 1
     for g in sonuc:   # sohbet numarasını ilk mesajdan öğren
@@ -108,7 +109,7 @@ def _gonder_siradaki(ayar: dict) -> None:
     s = kuyruk.pop(0)
     kalan = f"\n\n(Sırada {len(kuyruk)} soru daha var.)" if kuyruk else ""
     klavye = {"keyboard": [[{"text": x}] for x in s["secenekler"]], "resize_keyboard": True,
-              "one_time_keyboard": True, "is_persistent": True}
+              "one_time_keyboard": True}
     m = _api("sendMessage", chat_id=_sohbet(), text=f"❓ {s['no']}\n{s['metin']}{kalan}",
              reply_markup=klavye if s["secenekler"] else {"remove_keyboard": True})
     ayar["aktif"] = {"no": s["no"], "secenekler": s["secenekler"], "mesaj": m["message_id"]}
@@ -141,10 +142,10 @@ def foto(yol: str, aciklama: str = "") -> None:
             raise RuntimeError("foto gönderilemedi")
 
 
-def cevaplar() -> list:
+def cevaplar(bekle: int = 0) -> list:
     """Yeni mesajları okur. Açık sorunun cevabıysa kaydeder ve sıradaki soruyu gönderir."""
     yeni = []
-    for g in _guncellemeler():
+    for g in _guncellemeler(bekle):
         m = g.get("message") or {}
         metin = m.get("text", "")
         if not metin or metin == "/start":
@@ -169,6 +170,26 @@ def cevaplar() -> list:
     return yeni
 
 
+def surekli(saniye: int) -> None:
+    """GitHub Actions: belirtilen süre boyunca botu canlı dinler; cevap anında kaydedilir,
+    turların kuyruğa eklediği sorular en geç bir dakikada gönderilir."""
+    bitis = time.time() + saniye
+    while time.time() < bitis:
+        if (OFIS / ".git").exists():
+            subprocess.run(["git", "-C", str(OFIS), "pull", "-q", "--rebase", "--autostash"],
+                           capture_output=True, timeout=60)
+        try:
+            ayar = _ayar()
+            if not ayar.get("aktif") and ayar.get("kuyruk"):
+                _gonder_siradaki(ayar)
+                _kaydet(AYAR, ayar)
+            cevaplar(bekle=50)
+        except Exception as e:
+            print(f"(telegram hatası: {e})")
+            time.sleep(30)
+        _yayinla("dinle")
+
+
 def main() -> None:
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -180,6 +201,8 @@ def main() -> None:
             soru(sys.argv[2], sys.argv[3], sys.argv[4:])
         elif komut == "foto":
             foto(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "")
+        elif komut == "surekli":     # GitHub Actions: saatlerce canlı dinle
+            surekli(int(sys.argv[2]) if len(sys.argv) > 2 else 3600)
         elif komut == "dinle":       # GitHub Actions: cevapları kaydet, sıradakini sor
             cevaplar()
         elif komut == "cevaplar":    # turlar: işlenmemiş bütün cevapları ver ve işlendi say
