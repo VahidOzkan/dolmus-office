@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-07T23:03+03:00",
+ "guncelleme": "2026-12-07T23:06+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-07T21:53+03:00"
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: görev seçimi",
+   "zaman": "2026-12-07T23:02+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -32,16 +32,16 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Arayüz turu: menü ekranları",
-   "zaman": "2026-12-07T23:03+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-07T16:44+03:00"
   },
   {
    "id": "sanat",
    "ad": "Sanatçı",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-07T21:53+03:00"
+   "durum": "Çalışıyor",
+   "is": "Şehir: dükkân cephesi modeli",
+   "zaman": "2026-12-07T23:06+03:00"
   },
   {
    "id": "test",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-07T23:06+03:00",
+   "ad": "Sanatçı",
+   "durum": "Çalışıyor",
+   "is": "Şehir: dükkân cephesi modeli"
+  },
   {
    "zaman": "2026-12-07T23:03+03:00",
    "ad": "Oynanışçı",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "İlk açılış rehberi"
-  },
-  {
-   "zaman": "2026-12-05T12:41+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
