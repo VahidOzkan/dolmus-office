@@ -25,9 +25,9 @@
   {
    "id": "oynanis",
    "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-07T21:53+03:00"
+   "durum": "Çalışıyor",
+   "is": "Şehir ayrıntısı: anten yerleşimi",
+   "zaman": "2026-12-07T23:03+03:00"
   },
   {
    "id": "arayuz",
@@ -68,9 +68,9 @@
  "olaylar": [
   {
    "zaman": "2026-12-07T23:03+03:00",
-   "ad": "Arayüzcü",
+   "ad": "Oynanışçı",
    "durum": "Çalışıyor",
-   "is": "Arayüz turu: menü ekranları"
+   "is": "Şehir ayrıntısı: anten yerleşimi"
   },
   {
    "zaman": "2026-12-07T23:02+03:00",
