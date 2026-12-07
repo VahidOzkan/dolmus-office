@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-07T23:10+03:00"
+   "durum": "Çalışıyor",
+   "is": "Efekt yazı tipi incelemesi",
+   "zaman": "2026-12-07T23:23+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-07T23:23+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "Efekt yazı tipi incelemesi"
+  },
   {
    "zaman": "2026-12-07T23:23+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Sanatçı",
    "durum": "Çalışıyor",
    "is": "T-21 ağaç modeli"
-  },
-  {
-   "zaman": "2026-12-06T12:40+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-21 ağaç modeli incelemesi"
   }
  ]
 }
