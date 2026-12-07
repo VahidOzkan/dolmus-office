@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-07T21:54+03:00"
+   "durum": "Çalışıyor",
+   "is": "Şehir değişikliği incelemesi",
+   "zaman": "2026-12-07T23:06+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-07T23:06+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "Şehir değişikliği incelemesi"
+  },
   {
    "zaman": "2026-12-07T23:06+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
    "is": "Oyun turu: görev seçimi"
-  },
-  {
-   "zaman": "2026-12-05T16:45+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
