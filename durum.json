@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T12:41+03:00",
+ "guncelleme": "2026-12-07T12:45+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -25,9 +25,9 @@
   {
    "id": "oynanis",
    "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "Balkonu sahneye bağlama",
-   "zaman": "2026-12-07T12:41+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-07T12:45+03:00"
   },
   {
    "id": "arayuz",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-07T12:45+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-07T12:41+03:00",
    "ad": "Oynanışçı",
@@ -419,12 +425,6 @@
    "ad": "Sanatçı",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-03T21:40+03:00",
-   "ad": "Sanatçı",
-   "durum": "Çalışıyor",
-   "is": "Otobüs gövdesi hafifletme"
   }
  ]
 }
