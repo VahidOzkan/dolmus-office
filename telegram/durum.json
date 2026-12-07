@@ -1,6 +1,14 @@
 {
  "chat_id": 1583012269,
  "offset": 912115347,
- "aktif": null,
+ "aktif": {
+  "no": "A-009",
+  "secenekler": [
+   "Yalnız GÜM/PAT efektleri (tabelalar gerçekçi kalsın)",
+   "Hepsi Baloo 2",
+   "Hiçbiri, böyle kalsın"
+  ],
+  "mesaj": 63
+ },
  "kuyruk": []
 }
