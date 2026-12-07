@@ -52,5 +52,11 @@
   "cevap": "Ayarlar'da 'Rehberi tekrar göster'",
   "zaman": 1796619604,
   "islendi": true
+ },
+ {
+  "no": "A-009",
+  "cevap": "Yalnız GÜM/PAT efektleri (tabelalar gerçekçi kalsın)",
+  "zaman": 1796674446,
+  "islendi": false
  }
 ]
