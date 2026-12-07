@@ -33,7 +33,7 @@
    "id": "arayuz",
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
-   "is": "Arayüz: menü işleri",
+   "is": "Arayüz: ayarlar ekranı",
    "zaman": "2026-12-07T16:42+03:00"
   },
   {
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-07T16:42+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Çalışıyor",
+   "is": "Arayüz: ayarlar ekranı"
+  },
   {
    "zaman": "2026-12-07T16:42+03:00",
    "ad": "Arayüzcü",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-21 durak incelemesi"
-  },
-  {
-   "zaman": "2026-12-04T12:45+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Bot testleri"
   }
  ]
 }
