@@ -25,9 +25,9 @@
   {
    "id": "oynanis",
    "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-08T12:45+03:00"
+   "durum": "Çalışıyor",
+   "is": "Dolmuş gövdesi: dış kapı",
+   "zaman": "2026-12-08T21:38+03:00"
   },
   {
    "id": "arayuz",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-08T21:38+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Çalışıyor",
+   "is": "Dolmuş gövdesi: dış kapı"
+  },
   {
    "zaman": "2026-12-08T21:38+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-07T16:42+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Arayüz: ayarlar ekranı"
   }
  ]
 }
