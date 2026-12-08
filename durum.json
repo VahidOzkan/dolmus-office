@@ -39,9 +39,9 @@
   {
    "id": "sanat",
    "ad": "Sanatçı",
-   "durum": "Çalışıyor",
-   "is": "Gövde malzemelerini azaltma",
-   "zaman": "2026-12-08T18:39+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-08T18:44+03:00"
   },
   {
    "id": "test",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-08T18:44+03:00",
+   "ad": "Sanatçı",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-08T18:44+03:00",
    "ad": "Testçi",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-07T12:47+03:00",
    "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-07T12:47+03:00",
-   "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
   }
