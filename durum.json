@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T12:47+03:00",
+ "guncelleme": "2026-12-08T12:50+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "T-36/T-37 testleri",
-   "zaman": "2026-12-08T12:45+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-08T12:50+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-08T12:50+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-08T12:47+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Sanatçı",
    "durum": "Çalışıyor",
    "is": "Balkon modeli"
-  },
-  {
-   "zaman": "2026-12-07T12:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi"
   }
  ]
 }
