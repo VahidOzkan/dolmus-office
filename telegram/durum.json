@@ -9,5 +9,15 @@
   ],
   "mesaj": 71
  },
- "kuyruk": []
+ "kuyruk": [
+  {
+   "no": "A-011",
+   "metin": "Dış kapı, içerideki kapının yerinde olduğu için ön tekerin tam üstünde kalıyor. Böyle mi kalsın?",
+   "secenekler": [
+    "Böyle kalsın (kabin değişmez)",
+    "Kapı aksın önüne taşınsın",
+    "Ön aks geriye alınsın"
+   ]
+  }
+ ]
 }
