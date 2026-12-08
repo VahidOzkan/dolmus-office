@@ -62,10 +62,16 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-08T09:43+03:00"
+   "zaman": "2026-12-08T09:44+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-08T09:44+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-08T09:44+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Sanatçı",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-06T21:39+03:00",
-   "ad": "Sanatçı",
-   "durum": "Çalışıyor",
-   "is": "Sokak lambası modeli"
   }
  ]
 }
