@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-08T18:43+03:00"
+   "durum": "Çalışıyor",
+   "is": "Gövde kapısı incelemesi",
+   "zaman": "2026-12-08T21:41+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-08T21:41+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "Gövde kapısı incelemesi"
+  },
   {
    "zaman": "2026-12-08T21:41+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-21 pervaz incelemesi"
-  },
-  {
-   "zaman": "2026-12-07T21:47+03:00",
-   "ad": "Sanatçı",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
