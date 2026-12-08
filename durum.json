@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-08T09:44+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-36/T-37 inceleme",
+   "zaman": "2026-12-08T12:45+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-08T12:45+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-36/T-37 inceleme"
+  },
   {
    "zaman": "2026-12-08T12:45+03:00",
    "ad": "Testçi",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-06T21:42+03:00",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-06T21:42+03:00",
-   "ad": "Testçi",
    "durum": "Boşta",
    "is": ""
   }
