@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T09:39+03:00",
+ "guncelleme": "2026-12-08T09:40+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-07T23:24+03:00"
+   "durum": "Çalışıyor",
+   "is": "Koltuk ve model hattı incelemesi",
+   "zaman": "2026-12-08T09:40+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-08T09:40+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "Koltuk ve model hattı incelemesi"
+  },
   {
    "zaman": "2026-12-08T09:39+03:00",
    "ad": "Oynanışçı",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-06T12:43+03:00",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-06T12:43+03:00",
-   "ad": "Sanatçı",
    "durum": "Boşta",
    "is": ""
   }
