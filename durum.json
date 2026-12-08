@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T10:42+03:00",
+ "guncelleme": "2026-12-08T10:51+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Oyun içi göstergeler",
-   "zaman": "2026-12-08T10:42+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-08T10:51+03:00"
   },
   {
    "id": "sanat",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-08T10:51+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-08T10:42+03:00",
    "ad": "Arayüzcü",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "Lamba modeli incelemesi"
-  },
-  {
-   "zaman": "2026-12-06T21:41+03:00",
-   "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
