@@ -1,6 +1,13 @@
 {
  "chat_id": 1583012269,
  "offset": 912115348,
- "aktif": null,
+ "aktif": {
+  "no": "A-010",
+  "secenekler": [
+   "Evet: süre + güzergâh çubuğu",
+   "Hayır: yalnız süre rozeti"
+  ],
+  "mesaj": 71
+ },
  "kuyruk": []
 }
