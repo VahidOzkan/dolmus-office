@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T18:39+03:00",
+ "guncelleme": "2026-12-08T18:41+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-08T12:50+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-40 testleri",
+   "zaman": "2026-12-08T18:41+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-08T18:41+03:00",
+   "ad": "Testçi",
+   "durum": "Çalışıyor",
+   "is": "T-40 testleri"
+  },
   {
    "zaman": "2026-12-08T18:39+03:00",
    "ad": "Sanatçı",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-07T12:46+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-21 balkon inceleme"
   }
  ]
 }
