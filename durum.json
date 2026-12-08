@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-07T23:25+03:00",
+ "guncelleme": "2026-12-08T09:38+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-07T23:25+03:00"
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: görev seçimi",
+   "zaman": "2026-12-08T09:38+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Arayüz: efekt yazıları ve yıldız simgesi",
-   "zaman": "2026-12-07T23:15+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-07T23:25+03:00"
   },
   {
    "id": "sanat",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-08T09:38+03:00",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: görev seçimi"
+  },
   {
    "zaman": "2026-12-07T23:25+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Sanatçı",
    "durum": "Çalışıyor",
    "is": "T-21 ağaç modeli"
-  },
-  {
-   "zaman": "2026-12-06T12:40+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-21 ağaç modeli incelemesi"
   }
  ]
 }
