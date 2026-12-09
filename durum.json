@@ -39,9 +39,9 @@
   {
    "id": "sanat",
    "ad": "Sanatçı",
-   "durum": "Çalışıyor",
-   "is": "Gövdede kapı ve aks yeri",
-   "zaman": "2026-12-09T09:39+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-09T09:45+03:00"
   },
   {
    "id": "test",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T09:45+03:00",
+   "ad": "Sanatçı",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-09T09:45+03:00",
    "ad": "Oynanışçı",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
    "is": "Oyun turu: görev seçimi"
-  },
-  {
-   "zaman": "2026-12-07T23:25+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
