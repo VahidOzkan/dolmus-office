@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T18:38+03:00",
+ "guncelleme": "2026-12-09T18:39+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -25,9 +25,9 @@
   {
    "id": "oynanis",
    "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-09T12:46+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-50 kabin malzemeleri",
+   "zaman": "2026-12-09T18:39+03:00"
   },
   {
    "id": "arayuz",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T18:39+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Çalışıyor",
+   "is": "T-50 kabin malzemeleri"
+  },
   {
    "zaman": "2026-12-09T18:38+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-08T16:41+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Arayüz turu: menü ve ekran iyileştirmeleri"
   }
  ]
 }
