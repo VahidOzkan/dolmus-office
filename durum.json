@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T12:44+03:00",
+ "guncelleme": "2026-12-09T12:45+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -48,7 +48,7 @@
    "ad": "Testçi",
    "durum": "Çalışıyor",
    "is": "T-44/T-47 bot testleri",
-   "zaman": "2026-12-09T12:41+03:00"
+   "zaman": "2026-12-09T12:45+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T12:45+03:00",
+   "ad": "Testçi",
+   "durum": "Çalışıyor",
+   "is": "T-44/T-47 bot testleri"
+  },
   {
    "zaman": "2026-12-09T12:44+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-08T10:42+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Oyun içi göstergeler"
   }
  ]
 }
