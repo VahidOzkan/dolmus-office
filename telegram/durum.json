@@ -1,6 +1,14 @@
 {
  "chat_id": 1583012269,
  "offset": 912115352,
- "aktif": null,
+ "aktif": {
+  "no": "A-014",
+  "secenekler": [
+   "Durak 3 (GDD'deki sıradaki durak)",
+   "Yolcu çeşitliliği / komedi anları",
+   "Telefon testine kadar Oyun turlarını seyrelt"
+  ],
+  "mesaj": 93
+ },
  "kuyruk": []
 }
