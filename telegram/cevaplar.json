@@ -63,12 +63,12 @@
   "no": "A-010",
   "cevap": "Evet: süre + güzergâh çubuğu",
   "zaman": 1796795368,
-  "islendi": false
+  "islendi": true
  },
  {
   "no": "A-011",
   "cevap": "Kapı aksın önüne taşınsın",
   "zaman": 1796795392,
-  "islendi": false
+  "islendi": true
  }
 ]
