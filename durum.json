@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T09:44+03:00",
+ "guncelleme": "2026-12-09T09:45+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -25,9 +25,9 @@
   {
    "id": "oynanis",
    "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "Kapıyı ön aksın önüne taşıma",
-   "zaman": "2026-12-09T09:39+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-09T09:45+03:00"
   },
   {
    "id": "arayuz",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T09:45+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-09T09:44+03:00",
    "ad": "Kod İnceleyici",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-07T23:25+03:00",
    "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-07T23:25+03:00",
-   "ad": "Arayüzcü",
    "durum": "Boşta",
    "is": ""
   }
