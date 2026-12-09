@@ -4,9 +4,9 @@
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi",
-   "zaman": "2026-12-09T18:38+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-09T18:50+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T18:50+03:00",
+   "ad": "Koordinatör",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-09T18:50+03:00",
    "ad": "Oynanışçı",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
    "is": "Oyun turu: kayıt ve rapor"
-  },
-  {
-   "zaman": "2026-12-08T18:44+03:00",
-   "ad": "Sanatçı",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
