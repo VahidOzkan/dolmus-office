@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T12:41+03:00",
+ "guncelleme": "2026-12-09T12:44+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-44/T-47 kod inceleme",
-   "zaman": "2026-12-09T12:41+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-09T12:44+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T12:44+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-09T12:41+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "Oyun içi göstergeler"
-  },
-  {
-   "zaman": "2026-12-08T09:44+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
