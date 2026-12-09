@@ -62,10 +62,16 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-09T09:44+03:00"
+   "zaman": "2026-12-09T09:45+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T09:45+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-09T09:45+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "Koltuk ve model hattı incelemesi"
-  },
-  {
-   "zaman": "2026-12-08T09:39+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "Koltuk modeli ve çarpışma uyumu"
   }
  ]
 }
