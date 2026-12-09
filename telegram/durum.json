@@ -1,23 +1,14 @@
 {
  "chat_id": 1583012269,
- "offset": 912115348,
+ "offset": 912115349,
  "aktif": {
-  "no": "A-010",
+  "no": "A-011",
   "secenekler": [
-   "Evet: süre + güzergâh çubuğu",
-   "Hayır: yalnız süre rozeti"
+   "Böyle kalsın (kabin değişmez)",
+   "Kapı aksın önüne taşınsın",
+   "Ön aks geriye alınsın"
   ],
-  "mesaj": 71
+  "mesaj": 79
  },
- "kuyruk": [
-  {
-   "no": "A-011",
-   "metin": "Dış kapı, içerideki kapının yerinde olduğu için ön tekerin tam üstünde kalıyor. Böyle mi kalsın?",
-   "secenekler": [
-    "Böyle kalsın (kabin değişmez)",
-    "Kapı aksın önüne taşınsın",
-    "Ön aks geriye alınsın"
-   ]
-  }
- ]
+ "kuyruk": []
 }
