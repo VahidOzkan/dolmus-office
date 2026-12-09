@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T09:45+03:00",
+ "guncelleme": "2026-12-09T10:42+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-08T16:45+03:00"
+   "durum": "Çalışıyor",
+   "is": "Arayüz turu: yeni ekran işleri",
+   "zaman": "2026-12-09T10:42+03:00"
   },
   {
    "id": "sanat",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T10:42+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Çalışıyor",
+   "is": "Arayüz turu: yeni ekran işleri"
+  },
   {
    "zaman": "2026-12-09T09:45+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-32/T-33 inceleme"
-  },
-  {
-   "zaman": "2026-12-08T09:40+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Bot testleri"
   }
  ]
 }
