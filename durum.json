@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-09T16:50+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-50, T-51 inceleme",
+   "zaman": "2026-12-09T18:44+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T18:44+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-50, T-51 inceleme"
+  },
   {
    "zaman": "2026-12-09T18:44+03:00",
    "ad": "Oynanışçı",
@@ -419,12 +425,6 @@
    "ad": "Testçi",
    "durum": "Çalışıyor",
    "is": "T-40 testleri"
-  },
-  {
-   "zaman": "2026-12-08T18:39+03:00",
-   "ad": "Sanatçı",
-   "durum": "Çalışıyor",
-   "is": "Gövde malzemelerini azaltma"
   }
  ]
 }
