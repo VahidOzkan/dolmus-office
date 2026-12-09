@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "Durak hizası incelemesi",
-   "zaman": "2026-12-09T21:47+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-09T21:53+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T21:53+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-09T21:53+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-41 kod inceleme"
-  },
-  {
-   "zaman": "2026-12-08T21:41+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "Gövde kapısı incelemesi"
   }
  ]
 }
