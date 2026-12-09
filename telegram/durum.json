@@ -1,13 +1,6 @@
 {
  "chat_id": 1583012269,
- "offset": 912115350,
- "aktif": {
-  "no": "A-012",
-  "secenekler": [
-   "Onay kartı (EVET/HAYIR) — öneri",
-   "Hemen çıksın (şimdiki gibi)"
-  ],
-  "mesaj": 83
- },
+ "offset": 912115351,
+ "aktif": null,
  "kuyruk": []
 }
