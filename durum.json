@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-09T16:52+03:00",
+ "guncelleme": "2026-12-09T18:38+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-09T12:46+03:00"
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: görev seçimi",
+   "zaman": "2026-12-09T18:38+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T18:38+03:00",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: görev seçimi"
+  },
   {
    "zaman": "2026-12-09T16:52+03:00",
    "ad": "Arayüzcü",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "Arayüz turu: menü ve ekran iyileştirmeleri"
-  },
-  {
-   "zaman": "2026-12-08T12:50+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
