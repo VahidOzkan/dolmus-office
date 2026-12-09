@@ -1,14 +1,6 @@
 {
  "chat_id": 1583012269,
- "offset": 912115349,
- "aktif": {
-  "no": "A-011",
-  "secenekler": [
-   "Böyle kalsın (kabin değişmez)",
-   "Kapı aksın önüne taşınsın",
-   "Ön aks geriye alınsın"
-  ],
-  "mesaj": 79
- },
+ "offset": 912115350,
+ "aktif": null,
  "kuyruk": []
 }
