@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T09:41+03:00",
+ "guncelleme": "2026-12-09T09:42+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -61,11 +61,17 @@
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
-   "is": "Kapı taşıma incelemesi",
-   "zaman": "2026-12-09T09:41+03:00"
+   "is": "T-43 kod inceleme",
+   "zaman": "2026-12-09T09:42+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T09:42+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-43 kod inceleme"
+  },
   {
    "zaman": "2026-12-09T09:41+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "Arayüz: efekt yazıları ve yıldız simgesi"
-  },
-  {
-   "zaman": "2026-12-07T23:14+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: cevaplar ve görev seçimi"
   }
  ]
 }
