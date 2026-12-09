@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T18:40+03:00",
+ "guncelleme": "2026-12-09T18:44+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -25,9 +25,9 @@
   {
    "id": "oynanis",
    "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "T-51 hayalet görüş kontrolü",
-   "zaman": "2026-12-09T18:40+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-09T18:44+03:00"
   },
   {
    "id": "arayuz",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T18:44+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-09T18:40+03:00",
    "ad": "Oynanışçı",
@@ -419,12 +425,6 @@
    "ad": "Sanatçı",
    "durum": "Çalışıyor",
    "is": "Gövde malzemelerini azaltma"
-  },
-  {
-   "zaman": "2026-12-08T18:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi"
   }
  ]
 }
