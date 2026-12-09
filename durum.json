@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-09T12:46+03:00"
+   "durum": "Çalışıyor",
+   "is": "Testler (bot + başsız)",
+   "zaman": "2026-12-09T18:44+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T18:44+03:00",
+   "ad": "Testçi",
+   "durum": "Çalışıyor",
+   "is": "Testler (bot + başsız)"
+  },
   {
    "zaman": "2026-12-09T18:44+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-40 incelemesi"
-  },
-  {
-   "zaman": "2026-12-08T18:41+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "T-40 testleri"
   }
  ]
 }
