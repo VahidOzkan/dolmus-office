@@ -62,10 +62,16 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-09T12:44+03:00"
+   "zaman": "2026-12-09T12:46+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-09T12:46+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-09T12:46+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Oynanışçı",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-08T12:39+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "T-36/T-37: inceleme notları (kod)"
   }
  ]
 }
