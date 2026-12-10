@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T16:42+03:00",
+ "guncelleme": "2026-12-10T16:50+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Arayüz turu: menü ve ekran işleri",
-   "zaman": "2026-12-10T16:42+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-10T16:50+03:00"
   },
   {
    "id": "sanat",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-10T16:50+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-10T16:42+03:00",
    "ad": "Arayüzcü",
@@ -419,12 +425,6 @@
    "ad": "Sanatçı",
    "durum": "Çalışıyor",
    "is": "Gövdede kapı ve aks yeri"
-  },
-  {
-   "zaman": "2026-12-09T09:39+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "Kapıyı ön aksın önüne taşıma"
   }
  ]
 }
