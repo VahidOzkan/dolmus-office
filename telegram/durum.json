@@ -10,5 +10,15 @@
   ],
   "mesaj": 106
  },
- "kuyruk": []
+ "kuyruk": [
+  {
+   "no": "A-018",
+   "metin": "Oyun hattında açık görev kalmadı (kalanlar telefon gerektiriyor). Sıradaki iş ne olsun?",
+   "secenekler": [
+    "Yolcu çeşitliliği ve komedi anları",
+    "Durak 4",
+    "Telefon testine kadar Oyun turlarını seyrelt"
+   ]
+  }
+ ]
 }
