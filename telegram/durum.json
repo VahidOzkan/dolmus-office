@@ -10,5 +10,15 @@
   ],
   "mesaj": 93
  },
- "kuyruk": []
+ "kuyruk": [
+  {
+   "no": "A-015",
+   "metin": "Arayüz düğmelerine dokunma sesi eklendi. Ses karakteri ne olsun?",
+   "secenekler": [
+    "Yumuşak oyuncak pop (şimdiki)",
+    "Tahta tık (daha kuru)",
+    "Düğme sesi olmasın"
+   ]
+  }
+ ]
 }
