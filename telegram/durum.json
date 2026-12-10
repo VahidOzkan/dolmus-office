@@ -1,14 +1,6 @@
 {
  "chat_id": 1583012269,
- "offset": 912115354,
- "aktif": {
-  "no": "A-016",
-  "secenekler": [
-   "Demetevler (şimdiki)",
-   "Ostim (hattın son durağı)",
-   "GDD'deki başka ad (yazacağım)"
-  ],
-  "mesaj": 102
- },
+ "offset": 912115355,
+ "aktif": null,
  "kuyruk": []
 }
