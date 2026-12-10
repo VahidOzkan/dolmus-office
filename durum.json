@@ -4,9 +4,9 @@
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: kararlar, Durak 3",
-   "zaman": "2026-12-10T12:38+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-10T12:49+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-10T12:49+03:00",
+   "ad": "Koordinatör",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-10T12:49+03:00",
    "ad": "Oynanışçı",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
    "is": "Oyun turu: cevaplar ve görev seçimi"
-  },
-  {
-   "zaman": "2026-12-08T21:48+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
