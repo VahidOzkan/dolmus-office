@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-10T12:49+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-58 testler",
+   "zaman": "2026-12-10T18:41+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-10T18:41+03:00",
+   "ad": "Testçi",
+   "durum": "Çalışıyor",
+   "is": "T-58 testler"
+  },
   {
    "zaman": "2026-12-10T18:41+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-09T09:42+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-43 kod inceleme"
   }
  ]
 }
