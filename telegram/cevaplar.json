@@ -87,12 +87,12 @@
   "no": "A-014",
   "cevap": "Durak 3 (GDD'deki sıradaki durak)",
   "zaman": 1796891252,
-  "islendi": false
+  "islendi": true
  },
  {
   "no": "A-015",
   "cevap": "Yumuşak oyuncak pop (şimdiki)",
   "zaman": 1796892255,
-  "islendi": false
+  "islendi": true
  }
 ]
