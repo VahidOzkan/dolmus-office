@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T10:42+03:00",
+ "guncelleme": "2026-12-10T10:46+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Arayüz turu: test düzeni ve menü iyileştirmesi",
-   "zaman": "2026-12-10T10:42+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-10T10:46+03:00"
   },
   {
    "id": "sanat",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-10T10:46+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-10T10:42+03:00",
    "ad": "Arayüzcü",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-08T21:46+03:00",
    "ad": "Sanatçı",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-08T21:46+03:00",
-   "ad": "Testçi",
    "durum": "Boşta",
    "is": ""
   }
