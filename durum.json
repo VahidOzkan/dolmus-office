@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-11T18:55+03:00"
+   "durum": "Çalışıyor",
+   "is": "Yolcu tipleri incelemesi",
+   "zaman": "2026-12-11T21:41+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-11T21:41+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "Yolcu tipleri incelemesi"
+  },
   {
    "zaman": "2026-12-11T21:41+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Sanatçı",
    "durum": "Çalışıyor",
    "is": "Gövdede kapı ve aks yeri"
-  },
-  {
-   "zaman": "2026-12-09T09:39+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "Kapıyı ön aksın önüne taşıma"
   }
  ]
 }
