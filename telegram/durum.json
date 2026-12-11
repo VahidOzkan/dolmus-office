@@ -1,25 +1,16 @@
 {
  "chat_id": 1583012269,
- "offset": 912115355,
+ "offset": 912115356,
  "aktif": {
-  "no": "A-017",
+  "no": "A-018",
   "secenekler": [
-   "Her düşüşte (şimdiki)",
-   "Yalnız ilk 5 düşüşte",
-   "Kapalı"
+   "Yolcu çeşitliliği ve komedi anları",
+   "Durak 4",
+   "Telefon testine kadar Oyun turlarını seyrelt"
   ],
-  "mesaj": 106
+  "mesaj": 114
  },
  "kuyruk": [
-  {
-   "no": "A-018",
-   "metin": "Oyun hattında açık görev kalmadı (kalanlar telefon gerektiriyor). Sıradaki iş ne olsun?",
-   "secenekler": [
-    "Yolcu çeşitliliği ve komedi anları",
-    "Durak 4",
-    "Telefon testine kadar Oyun turlarını seyrelt"
-   ]
-  },
   {
    "no": "A-019",
    "metin": "Titreşim: düşüşte ve ani frende telefon kısa titresin mi? (Ayarlar'da aç/kapa olur)",
