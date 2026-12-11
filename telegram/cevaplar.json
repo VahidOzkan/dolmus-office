@@ -117,12 +117,12 @@
   "no": "A-019",
   "cevap": "Evet: düşüş + ani fren, Ayarlar'da aç/kapa",
   "zaman": 1796997053,
-  "islendi": false
+  "islendi": true
  },
  {
   "no": "A-020",
   "cevap": "Mağaza görselleri düzeni (Play tanıtım + 4 ekran)",
   "zaman": 1796997420,
-  "islendi": false
+  "islendi": true
  }
 ]
