@@ -1,15 +1,7 @@
 {
  "chat_id": 1583012269,
- "offset": 912115357,
- "aktif": {
-  "no": "A-019",
-  "secenekler": [
-   "Evet: düşüş + ani fren, Ayarlar'da aç/kapa",
-   "Yalnız düşüşte",
-   "Titreşim olmasın"
-  ],
-  "mesaj": 118
- },
+ "offset": 912115358,
+ "aktif": null,
  "kuyruk": [
   {
    "no": "A-020",
