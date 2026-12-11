@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu testleri",
-   "zaman": "2026-12-11T18:42+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-11T18:55+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-11T18:55+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-11T18:55+03:00",
    "ad": "Oynanışçı",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-08T21:48+03:00",
    "ad": "Oyun Yönetmeni",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-08T21:48+03:00",
-   "ad": "Testçi",
    "durum": "Boşta",
    "is": ""
   }
