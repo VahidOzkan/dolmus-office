@@ -4,9 +4,9 @@
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi",
-   "zaman": "2026-12-11T18:38+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-11T18:55+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-11T18:55+03:00",
+   "ad": "Koordinatör",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-11T18:55+03:00",
    "ad": "Kod İnceleyici",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-08T21:48+03:00",
    "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-08T21:48+03:00",
-   "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
   }
