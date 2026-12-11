@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T09:39+03:00",
+ "guncelleme": "2026-12-11T10:43+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -33,8 +33,8 @@
    "id": "arayuz",
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
-   "is": "Arayüz turu: menü ve ekran işleri",
-   "zaman": "2026-12-10T16:42+03:00"
+   "is": "Ekran uyumu ve menü geçişleri",
+   "zaman": "2026-12-11T10:43+03:00"
   },
   {
    "id": "sanat",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-11T10:43+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Çalışıyor",
+   "is": "Ekran uyumu ve menü geçişleri"
+  },
   {
    "zaman": "2026-12-11T09:39+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Testçi",
    "durum": "Çalışıyor",
    "is": "T-44/T-47 bot testleri"
-  },
-  {
-   "zaman": "2026-12-09T12:39+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "T-44 iç kemer, T-47 ragdoll saydamlığı"
   }
  ]
 }
