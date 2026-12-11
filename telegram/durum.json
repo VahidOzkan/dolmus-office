@@ -19,6 +19,15 @@
     "Durak 4",
     "Telefon testine kadar Oyun turlarını seyrelt"
    ]
+  },
+  {
+   "no": "A-019",
+   "metin": "Titreşim: düşüşte ve ani frende telefon kısa titresin mi? (Ayarlar'da aç/kapa olur)",
+   "secenekler": [
+    "Evet: düşüş + ani fren, Ayarlar'da aç/kapa",
+    "Yalnız düşüşte",
+    "Titreşim olmasın"
+   ]
   }
  ]
 }
