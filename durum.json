@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-11T09:38+03:00",
+ "guncelleme": "2026-12-11T09:39+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: cevaplar ve görev seçimi",
-   "zaman": "2026-12-11T09:38+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-11T09:39+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-11T09:39+03:00",
+   "ad": "Koordinatör",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-11T09:38+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Oynanışçı",
    "durum": "Çalışıyor",
    "is": "T-44 iç kemer, T-47 ragdoll saydamlığı"
-  },
-  {
-   "zaman": "2026-12-09T12:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi"
   }
  ]
 }
