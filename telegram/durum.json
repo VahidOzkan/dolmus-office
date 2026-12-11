@@ -10,5 +10,15 @@
   ],
   "mesaj": 118
  },
- "kuyruk": []
+ "kuyruk": [
+  {
+   "no": "A-020",
+   "metin": "Arayüz hattında açık iş kalmadı (kalanlar telefon gerektiriyor). Sıradaki arayüz işi ne olsun?",
+   "secenekler": [
+    "Mağaza görselleri düzeni (Play tanıtım + 4 ekran)",
+    "Telefon testine kadar Arayüz turlarını seyrelt",
+    "İngilizce dil seçeneği"
+   ]
+  }
+ ]
 }
