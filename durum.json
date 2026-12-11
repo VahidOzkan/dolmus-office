@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T18:45+03:00",
+ "guncelleme": "2026-12-11T18:55+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -25,9 +25,9 @@
   {
    "id": "oynanis",
    "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "T-64 titreşim, T-66 düşüş komedisi",
-   "zaman": "2026-12-11T18:42+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-11T18:55+03:00"
   },
   {
    "id": "arayuz",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-11T18:55+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-11T18:45+03:00",
    "ad": "Kod İnceleyici",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-08T21:48+03:00",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-08T21:48+03:00",
-   "ad": "Sanatçı",
    "durum": "Boşta",
    "is": ""
   }
