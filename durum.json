@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-11T16:49+03:00",
+ "guncelleme": "2026-12-11T18:38+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-11T12:39+03:00"
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: görev seçimi",
+   "zaman": "2026-12-11T18:38+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -67,208 +67,10 @@
  ],
  "olaylar": [
   {
-   "zaman": "2026-12-11T16:49+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-11T16:47+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-11T16:45+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-61/T-62 diff incelemesi"
-  },
-  {
-   "zaman": "2026-12-11T16:42+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Arayüz turu: menü ve ekranlar"
-  },
-  {
-   "zaman": "2026-12-11T12:39+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-11T12:38+03:00",
+   "zaman": "2026-12-11T18:38+03:00",
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
-   "is": "Oyun turu: cevaplar ve görev seçimi"
-  },
-  {
-   "zaman": "2026-12-11T10:52+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-11T10:43+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Ekran uyumu ve menü geçişleri"
-  },
-  {
-   "zaman": "2026-12-11T09:39+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-11T09:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: cevaplar ve görev seçimi"
-  },
-  {
-   "zaman": "2026-12-10T21:39+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-10T21:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: cevaplar ve görev seçimi"
-  },
-  {
-   "zaman": "2026-12-10T18:45+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-10T18:45+03:00",
-   "ad": "Koordinatör",
-   "durum": "Bekliyor",
-   "is": "A-018: Oyun hattının sıradaki işi"
-  },
-  {
-   "zaman": "2026-12-10T18:45+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-10T18:44+03:00",
-   "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-10T18:44+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-10T18:41+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "T-58 testler"
-  },
-  {
-   "zaman": "2026-12-10T18:41+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-58 inceleme"
-  },
-  {
-   "zaman": "2026-12-10T18:39+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "T-58 kel yolcu kafa ağı"
-  },
-  {
-   "zaman": "2026-12-10T18:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: cevaplar ve görev seçimi"
-  },
-  {
-   "zaman": "2026-12-10T16:50+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-10T16:42+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Arayüz turu: menü ve ekran işleri"
-  },
-  {
-   "zaman": "2026-12-10T12:49+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-10T12:49+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-10T12:49+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-10T12:49+03:00",
-   "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-10T12:42+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-55 inceleme"
-  },
-  {
-   "zaman": "2026-12-10T12:42+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Testler: 3 durak"
-  },
-  {
-   "zaman": "2026-12-10T12:42+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-10T12:39+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "Durak 3 olay dizisi"
-  },
-  {
-   "zaman": "2026-12-10T12:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: kararlar, Durak 3"
-  },
-  {
-   "zaman": "2026-12-10T10:46+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-10T10:42+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Arayüz turu: test düzeni ve menü iyileştirmesi"
+   "is": "Oyun turu: görev seçimi"
   },
   {
    "zaman": "2026-12-10T09:39+03:00",
@@ -423,6 +225,204 @@
   {
    "zaman": "2026-12-09T12:46+03:00",
    "ad": "Koordinatör",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-09T12:46+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-09T12:46+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-09T12:46+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-09T12:45+03:00",
+   "ad": "Testçi",
+   "durum": "Çalışıyor",
+   "is": "T-44/T-47 bot testleri"
+  },
+  {
+   "zaman": "2026-12-09T12:44+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-09T12:41+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-44/T-47 kod inceleme"
+  },
+  {
+   "zaman": "2026-12-09T12:41+03:00",
+   "ad": "Testçi",
+   "durum": "Çalışıyor",
+   "is": "T-44/T-47 bot testleri"
+  },
+  {
+   "zaman": "2026-12-09T12:39+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Çalışıyor",
+   "is": "T-44 iç kemer, T-47 ragdoll saydamlığı"
+  },
+  {
+   "zaman": "2026-12-09T12:38+03:00",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: görev seçimi"
+  },
+  {
+   "zaman": "2026-12-09T10:46+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-09T10:42+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Çalışıyor",
+   "is": "Arayüz turu: yeni ekran işleri"
+  },
+  {
+   "zaman": "2026-12-09T09:45+03:00",
+   "ad": "Koordinatör",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-09T09:45+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-09T09:45+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-09T09:45+03:00",
+   "ad": "Sanatçı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-09T09:45+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-09T09:44+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-09T09:42+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-43 kod inceleme"
+  },
+  {
+   "zaman": "2026-12-09T09:41+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "Kapı taşıma incelemesi"
+  },
+  {
+   "zaman": "2026-12-09T09:41+03:00",
+   "ad": "Testçi",
+   "durum": "Çalışıyor",
+   "is": "Kapı taşıma: bot testleri"
+  },
+  {
+   "zaman": "2026-12-09T09:39+03:00",
+   "ad": "Sanatçı",
+   "durum": "Çalışıyor",
+   "is": "Gövdede kapı ve aks yeri"
+  },
+  {
+   "zaman": "2026-12-09T09:39+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Çalışıyor",
+   "is": "Kapıyı ön aksın önüne taşıma"
+  },
+  {
+   "zaman": "2026-12-09T09:38+03:00",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: cevaplar ve görev seçimi"
+  },
+  {
+   "zaman": "2026-12-08T21:48+03:00",
+   "ad": "Koordinatör",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-08T21:48+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-08T21:48+03:00",
+   "ad": "Oyun Yönetmeni",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-08T21:48+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-08T21:48+03:00",
+   "ad": "Sanatçı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-08T21:48+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-08T21:47+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-08T21:46+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-42 kod inceleme"
+  },
+  {
+   "zaman": "2026-12-08T21:46+03:00",
+   "ad": "Sanatçı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-08T21:46+03:00",
+   "ad": "Testçi",
    "durum": "Boşta",
    "is": ""
   }
