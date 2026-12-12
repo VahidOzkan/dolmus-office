@@ -62,10 +62,16 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-12T21:43+03:00"
+   "zaman": "2026-12-12T21:45+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-12T21:45+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-12T21:45+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-09T21:53+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: kayıt ve özet"
   }
  ]
 }
