@@ -1,6 +1,14 @@
 {
  "chat_id": 1583012269,
  "offset": 912115360,
- "aktif": null,
+ "aktif": {
+  "no": "A-022",
+  "secenekler": [
+   "Şimdiki: Ani frende ayakta kal! / Eğil, dengeni koru! / Düştün mü? Tekrar dene! / Durak durak ilerle",
+   "Esprili: Frene hazır ol! / Düşmek yok! / Teyzeye çarpma! / OSTİM'e kadar dayan!",
+   "Başlıksız, yalnız ekran"
+  ],
+  "mesaj": 130
+ },
  "kuyruk": []
 }
