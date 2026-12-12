@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T12:38+03:00",
+ "guncelleme": "2026-12-12T12:47+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -25,9 +25,9 @@
   {
    "id": "oynanis",
    "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "T-70 kol yorgunluğu ayarı",
-   "zaman": "2026-12-12T12:38+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-12T12:47+03:00"
   },
   {
    "id": "arayuz",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-12T12:47+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-12T12:38+03:00",
    "ad": "Oynanışçı",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-09T12:46+03:00",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-09T12:46+03:00",
-   "ad": "Oynanışçı",
    "durum": "Boşta",
    "is": ""
   }
