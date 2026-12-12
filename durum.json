@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T09:45+03:00",
+ "guncelleme": "2026-12-12T09:47+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "T-69 testleri",
-   "zaman": "2026-12-12T09:45+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-12T09:47+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-12T09:47+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-12T09:45+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-09T10:42+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Arayüz turu: yeni ekran işleri"
   }
  ]
 }
