@@ -4,8 +4,8 @@
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Bekliyor",
-   "is": "A-021 karar bekleniyor",
+   "durum": "Boşta",
+   "is": "",
    "zaman": "2026-12-12T09:47+03:00"
   },
   {
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-12T09:47+03:00",
+   "ad": "Koordinatör",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-12T09:47+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Testçi",
    "durum": "Çalışıyor",
    "is": "T-44/T-47 bot testleri"
-  },
-  {
-   "zaman": "2026-12-09T12:39+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "T-44 iç kemer, T-47 ragdoll saydamlığı"
   }
  ]
 }
