@@ -25,9 +25,9 @@
   {
    "id": "oynanis",
    "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-12T09:45+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-70 kol yorgunluğu ayarı",
+   "zaman": "2026-12-12T12:38+03:00"
   },
   {
    "id": "arayuz",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-12T12:38+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Çalışıyor",
+   "is": "T-70 kol yorgunluğu ayarı"
+  },
   {
    "zaman": "2026-12-12T12:38+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Oynanışçı",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-09T12:45+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "T-44/T-47 bot testleri"
   }
  ]
 }
