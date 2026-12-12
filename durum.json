@@ -4,9 +4,9 @@
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi",
-   "zaman": "2026-12-12T09:38+03:00"
+   "durum": "Bekliyor",
+   "is": "A-021 karar bekleniyor",
+   "zaman": "2026-12-12T09:47+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-12T09:47+03:00",
+   "ad": "Koordinatör",
+   "durum": "Bekliyor",
+   "is": "A-021 karar bekleniyor"
+  },
   {
    "zaman": "2026-12-12T09:47+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Oynanışçı",
    "durum": "Çalışıyor",
    "is": "T-44 iç kemer, T-47 ragdoll saydamlığı"
-  },
-  {
-   "zaman": "2026-12-09T12:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi"
   }
  ]
 }
