@@ -61,11 +61,17 @@
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
-   "is": "T-75 inceleme",
+   "is": "T-75 kod inceleme",
    "zaman": "2026-12-12T21:41+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-12T21:41+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-75 kod inceleme"
+  },
   {
    "zaman": "2026-12-12T21:41+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Oynanışçı",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-09T21:47+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "Durak hizası incelemesi"
   }
  ]
 }
