@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T12:48+03:00",
+ "guncelleme": "2026-12-12T16:42+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-12T10:51+03:00"
+   "durum": "Çalışıyor",
+   "is": "Sonuç kartı iyileştirmeleri",
+   "zaman": "2026-12-12T16:42+03:00"
   },
   {
    "id": "sanat",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-12T16:42+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Çalışıyor",
+   "is": "Sonuç kartı iyileştirmeleri"
+  },
   {
    "zaman": "2026-12-12T12:48+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "Arayüz turu: menü ekranları"
-  },
-  {
-   "zaman": "2026-12-09T12:46+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
