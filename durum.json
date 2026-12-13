@@ -27,7 +27,7 @@
    "ad": "Oynanışçı",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-13T21:41+03:00"
+   "zaman": "2026-12-13T21:52+03:00"
   },
   {
    "id": "arayuz",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-13T21:52+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-13T21:52+03:00",
    "ad": "Oyun Yönetmeni",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "Durak hizası incelemesi"
-  },
-  {
-   "zaman": "2026-12-09T21:47+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Regresyon testleri"
   }
  ]
 }
