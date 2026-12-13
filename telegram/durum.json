@@ -18,6 +18,15 @@
     "Rozet olmasın",
     "Duraklar düğmesinde küçük sayı"
    ]
+  },
+  {
+   "no": "A-027",
+   "metin": "Durak 4 hazır (çukur + ani şerit değiştirme olaylarıyla). Semt adı ne olsun?",
+   "secenekler": [
+    "İvedik (öneri; Ostim son durağa kalır)",
+    "Ostim (son durak)",
+    "Batıkent"
+   ]
   }
  ]
 }
