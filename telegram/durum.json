@@ -10,5 +10,14 @@
   ],
   "mesaj": 141
  },
- "kuyruk": []
+ "kuyruk": [
+  {
+   "no": "A-025",
+   "metin": "Duraklar kartında en iyi yıldız gösterilsin mi? (T-78 öneriyle uygulandı)",
+   "secenekler": [
+    "Evet: kayda en iyi yıldız, kartta 3 küçük yıldız",
+    "Hayır: kartta eskisi gibi tek vardın yıldızı"
+   ]
+  }
+ ]
 }
