@@ -13,7 +13,7 @@
    "ad": "Oyun Yönetmeni",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-08T21:48+03:00"
+   "zaman": "2026-12-13T21:52+03:00"
   },
   {
    "id": "mimar",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-13T21:52+03:00",
+   "ad": "Oyun Yönetmeni",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-13T21:52+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Testçi",
    "durum": "Çalışıyor",
    "is": "Regresyon testleri"
-  },
-  {
-   "zaman": "2026-12-09T21:39+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "Durak hizası"
   }
  ]
 }
