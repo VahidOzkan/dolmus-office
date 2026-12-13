@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "T-83 testler",
-   "zaman": "2026-12-13T18:42+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-13T18:46+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-13T18:46+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-13T18:46+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Oynanışçı",
    "durum": "Çalışıyor",
    "is": "T-51 hayalet görüş kontrolü"
-  },
-  {
-   "zaman": "2026-12-09T18:39+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "T-50 kabin malzemeleri"
   }
  ]
 }
