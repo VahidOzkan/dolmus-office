@@ -1,24 +1,15 @@
 {
  "chat_id": 1583012269,
- "offset": 912115362,
+ "offset": 912115363,
  "aktif": {
-  "no": "A-024",
+  "no": "A-025",
   "secenekler": [
-   "Durak 4 (öneri)",
-   "Domino komedisi",
-   "Şehir görselleri"
+   "Evet: kayda en iyi yıldız, kartta 3 küçük yıldız",
+   "Hayır: kartta eskisi gibi tek vardın yıldızı"
   ],
-  "mesaj": 141
+  "mesaj": 150
  },
  "kuyruk": [
-  {
-   "no": "A-025",
-   "metin": "Duraklar kartında en iyi yıldız gösterilsin mi? (T-78 öneriyle uygulandı)",
-   "secenekler": [
-    "Evet: kayda en iyi yıldız, kartta 3 küçük yıldız",
-    "Hayır: kartta eskisi gibi tek vardın yıldızı"
-   ]
-  },
   {
    "no": "A-026",
    "metin": "Ana menüde toplam yıldız rozeti (ör. 4/9) olsun mu?",
