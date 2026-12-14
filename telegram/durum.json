@@ -1,14 +1,6 @@
 {
  "chat_id": 1583012269,
- "offset": 912115365,
- "aktif": {
-  "no": "A-027",
-  "secenekler": [
-   "İvedik (öneri; Ostim son durağa kalır)",
-   "Ostim (son durak)",
-   "Batıkent"
-  ],
-  "mesaj": 157
- },
+ "offset": 912115366,
+ "aktif": null,
  "kuyruk": []
 }
