@@ -53,9 +53,9 @@
   {
    "id": "performans",
    "ad": "Performanscı",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": ""
+   "durum": "Çalışıyor",
+   "is": "Performans taraması",
+   "zaman": "2026-12-14T20:21+03:00"
   },
   {
    "id": "kod-inceleyici",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T20:21+03:00",
+   "ad": "Performanscı",
+   "durum": "Çalışıyor",
+   "is": "Performans taraması"
+  },
   {
    "zaman": "2026-12-14T20:21+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Testçi",
    "durum": "Çalışıyor",
    "is": "T-83 testler"
-  },
-  {
-   "zaman": "2026-12-13T18:42+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-83 inceleme"
   }
  ]
 }
