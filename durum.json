@@ -25,9 +25,9 @@
   {
    "id": "oynanis",
    "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-14T12:52+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-96 giriş düzeltmeleri",
+   "zaman": "2026-12-14T18:39+03:00"
   },
   {
    "id": "arayuz",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T18:39+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Çalışıyor",
+   "is": "T-96 giriş düzeltmeleri"
+  },
   {
    "zaman": "2026-12-14T18:39+03:00",
    "ad": "Sanatçı",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "Titreşim ayarı ve mağaza görselleri"
-  },
-  {
-   "zaman": "2026-12-12T09:47+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
