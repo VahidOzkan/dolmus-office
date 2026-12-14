@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-14T16:51+03:00",
+ "guncelleme": "2026-12-14T18:38+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-14T12:52+03:00"
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: sunroof",
+   "zaman": "2026-12-14T18:38+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T18:38+03:00",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: sunroof"
+  },
   {
    "zaman": "2026-12-14T16:51+03:00",
    "ad": "Arayüzcü",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Bekliyor",
    "is": "A-021 karar bekleniyor"
-  },
-  {
-   "zaman": "2026-12-12T09:47+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
