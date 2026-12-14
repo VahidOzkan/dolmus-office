@@ -61,11 +61,17 @@
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
-   "is": "T-91, T-96 inceleme",
+   "is": "T-91/T-96 kod inceleme",
    "zaman": "2026-12-14T18:52+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T18:52+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-91/T-96 kod inceleme"
+  },
   {
    "zaman": "2026-12-14T18:52+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-81/T-82 kod inceleme"
-  },
-  {
-   "zaman": "2026-12-13T16:42+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Mola kartı ve ana menü yıldızları"
   }
  ]
 }
