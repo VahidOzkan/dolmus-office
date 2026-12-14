@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T09:43+03:00",
+ "guncelleme": "2026-12-14T10:42+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-13T16:50+03:00"
+   "durum": "Çalışıyor",
+   "is": "Arayüz turu: menü ve ekranlar",
+   "zaman": "2026-12-14T10:42+03:00"
   },
   {
    "id": "sanat",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T10:42+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Çalışıyor",
+   "is": "Arayüz turu: menü ve ekranlar"
+  },
   {
    "zaman": "2026-12-14T09:43+03:00",
    "ad": "Koordinatör",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-11T18:55+03:00",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-11T18:55+03:00",
-   "ad": "Oynanışçı",
    "durum": "Boşta",
    "is": ""
   }
