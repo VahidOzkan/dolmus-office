@@ -61,11 +61,17 @@
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
-   "is": "T-85 incelemesi",
+   "is": "T-85 inceleme",
    "zaman": "2026-12-14T09:40+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T09:40+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-85 inceleme"
+  },
   {
    "zaman": "2026-12-14T09:40+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Oynanışçı",
    "durum": "Çalışıyor",
    "is": "T-64 titreşim, T-66 düşüş komedisi"
-  },
-  {
-   "zaman": "2026-12-11T18:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi"
   }
  ]
 }
