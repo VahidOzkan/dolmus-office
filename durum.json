@@ -39,9 +39,9 @@
   {
    "id": "sanat",
    "ad": "Sanatçı",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-14T19:00+03:00"
+   "durum": "Çalışıyor",
+   "is": "Dış araç modelleri",
+   "zaman": "2026-12-14T21:39+03:00"
   },
   {
    "id": "test",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T21:39+03:00",
+   "ad": "Sanatçı",
+   "durum": "Çalışıyor",
+   "is": "Dış araç modelleri"
+  },
   {
    "zaman": "2026-12-14T21:39+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "Durak 4 incelemesi"
-  },
-  {
-   "zaman": "2026-12-13T21:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu"
   }
  ]
 }
