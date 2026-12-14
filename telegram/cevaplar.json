@@ -153,18 +153,18 @@
   "no": "A-025",
   "cevap": "Evet: kayda en iyi yıldız, kartta 3 küçük yıldız",
   "zaman": 1797225230,
-  "islendi": false
+  "islendi": true
  },
  {
   "no": "A-026",
   "cevap": "BAŞLA'nın üstünde rozet (öneri)",
   "zaman": 1797225234,
-  "islendi": false
+  "islendi": true
  },
  {
   "no": "A-027",
   "cevap": "İvedik (öneri; Ostim son durağa kalır)",
   "zaman": 1797225241,
-  "islendi": false
+  "islendi": true
  }
 ]
