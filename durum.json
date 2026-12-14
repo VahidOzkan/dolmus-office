@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-14T09:43+03:00"
+   "durum": "Çalışıyor",
+   "is": "Tam test takımı",
+   "zaman": "2026-12-14T18:52+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T18:52+03:00",
+   "ad": "Testçi",
+   "durum": "Çalışıyor",
+   "is": "Tam test takımı"
+  },
   {
    "zaman": "2026-12-14T18:52+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "Mola kartı ve ana menü yıldızları"
-  },
-  {
-   "zaman": "2026-12-12T10:51+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
