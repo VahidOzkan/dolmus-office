@@ -25,8 +25,8 @@
   {
    "id": "oynanis",
    "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "Durak 4 uyarı aralıkları",
+   "durum": "Boşta",
+   "is": "",
    "zaman": "2026-12-14T09:40+03:00"
   },
   {
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T09:40+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-14T09:40+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
    "is": "Oyun turu: karar ve görev seçimi"
-  },
-  {
-   "zaman": "2026-12-09T21:54+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
