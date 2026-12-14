@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-14T22:17+03:00",
+ "guncelleme": "2026-12-14T22:18+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: dış araç modelleri",
-   "zaman": "2026-12-14T21:39+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-14T22:18+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T22:18+03:00",
+   "ad": "Koordinatör",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-14T22:17+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Testçi",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-13T21:48+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Dört durak testleri"
   }
  ]
 }
