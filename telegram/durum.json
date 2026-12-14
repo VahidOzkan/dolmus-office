@@ -1,24 +1,16 @@
 {
  "chat_id": 1583012269,
- "offset": 912115363,
+ "offset": 912115364,
  "aktif": {
-  "no": "A-025",
+  "no": "A-026",
   "secenekler": [
-   "Evet: kayda en iyi yıldız, kartta 3 küçük yıldız",
-   "Hayır: kartta eskisi gibi tek vardın yıldızı"
+   "BAŞLA'nın üstünde rozet (öneri)",
+   "Rozet olmasın",
+   "Duraklar düğmesinde küçük sayı"
   ],
-  "mesaj": 150
+  "mesaj": 154
  },
  "kuyruk": [
-  {
-   "no": "A-026",
-   "metin": "Ana menüde toplam yıldız rozeti (ör. 4/9) olsun mu?",
-   "secenekler": [
-    "BAŞLA'nın üstünde rozet (öneri)",
-    "Rozet olmasın",
-    "Duraklar düğmesinde küçük sayı"
-   ]
-  },
   {
    "no": "A-027",
    "metin": "Durak 4 hazır (çukur + ani şerit değiştirme olaylarıyla). Semt adı ne olsun?",
