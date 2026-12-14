@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T14:17+03:00",
+ "guncelleme": "2026-12-14T16:43+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-14T10:51+03:00"
+   "durum": "Çalışıyor",
+   "is": "Giriş sahnesi arayüzü: MOLA hatası ve yeni olay tanıtımı",
+   "zaman": "2026-12-14T16:43+03:00"
   },
   {
    "id": "sanat",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T16:43+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Çalışıyor",
+   "is": "Giriş sahnesi arayüzü: MOLA hatası ve yeni olay tanıtımı"
+  },
   {
    "zaman": "2026-12-14T14:17+03:00",
    "ad": "Mimar",
@@ -419,12 +425,6 @@
    "ad": "Testçi",
    "durum": "Çalışıyor",
    "is": "T-69 testleri"
-  },
-  {
-   "zaman": "2026-12-12T09:45+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
