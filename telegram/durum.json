@@ -27,6 +27,15 @@
     "Her denemede (dokunarak geçilir)",
     "Yalnız durağın ilk açılışında, bir kez"
    ]
+  },
+  {
+   "no": "A-031",
+   "metin": "Giriş sahnesindeki YENİ! olay etiketi (Durak 4: ÇUKUR · ANİ ŞERİT) ne zaman görünsün?",
+   "secenekler": [
+    "Durağa varılana kadar her girişte",
+    "Yalnız durağın ilk denemesinde",
+    "Hiç gösterilmesin"
+   ]
   }
  ]
 }
