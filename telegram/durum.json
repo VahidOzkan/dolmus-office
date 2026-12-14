@@ -10,5 +10,14 @@
   ],
   "mesaj": 160
  },
- "kuyruk": []
+ "kuyruk": [
+  {
+   "no": "A-029",
+   "metin": "Ani şerit değiştirmede de kısa titreşim olsun mu?",
+   "secenekler": [
+    "Evet, ani frendeki gibi kısa (öneri)",
+    "Hayır, yalnız ani fren ve düşüş"
+   ]
+  }
+ ]
 }
