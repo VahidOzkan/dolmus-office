@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-14T20:24+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-92 incelemesi",
+   "zaman": "2026-12-14T21:51+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T21:51+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-92 incelemesi"
+  },
   {
    "zaman": "2026-12-14T21:51+03:00",
    "ad": "Sanatçı",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-84 kod inceleme"
-  },
-  {
-   "zaman": "2026-12-13T21:41+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
