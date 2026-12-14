@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Tam test takımı",
-   "zaman": "2026-12-14T18:52+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-14T19:00+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T19:00+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-14T19:00+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
    "is": "Oyun turu: T-83"
-  },
-  {
-   "zaman": "2026-12-13T18:39+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "T-83 saçılan eşya düzeltmeleri"
   }
  ]
 }
