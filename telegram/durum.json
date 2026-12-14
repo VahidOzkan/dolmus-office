@@ -1,24 +1,14 @@
 {
  "chat_id": 1583012269,
- "offset": 912115364,
+ "offset": 912115365,
  "aktif": {
-  "no": "A-026",
+  "no": "A-027",
   "secenekler": [
-   "BAŞLA'nın üstünde rozet (öneri)",
-   "Rozet olmasın",
-   "Duraklar düğmesinde küçük sayı"
+   "İvedik (öneri; Ostim son durağa kalır)",
+   "Ostim (son durak)",
+   "Batıkent"
   ],
-  "mesaj": 154
+  "mesaj": 157
  },
- "kuyruk": [
-  {
-   "no": "A-027",
-   "metin": "Durak 4 hazır (çukur + ani şerit değiştirme olaylarıyla). Semt adı ne olsun?",
-   "secenekler": [
-    "İvedik (öneri; Ostim son durağa kalır)",
-    "Ostim (son durak)",
-    "Batıkent"
-   ]
-  }
- ]
+ "kuyruk": []
 }
