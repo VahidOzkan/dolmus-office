@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T14:11+03:00",
+ "guncelleme": "2026-12-14T14:17+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -18,9 +18,9 @@
   {
    "id": "mimar",
    "ad": "Mimar",
-   "durum": "Çalışıyor",
-   "is": "Teknik borç turu",
-   "zaman": "2026-12-14T14:11+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-14T14:17+03:00"
   },
   {
    "id": "oynanis",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-14T14:17+03:00",
+   "ad": "Mimar",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-14T14:11+03:00",
    "ad": "Mimar",
@@ -419,12 +425,6 @@
    "ad": "Oynanışçı",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-12T09:44+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "T-69: durak dizilişi ayarı"
   }
  ]
 }
