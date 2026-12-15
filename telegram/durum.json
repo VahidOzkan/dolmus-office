@@ -1,24 +1,14 @@
 {
  "chat_id": 1583012269,
- "offset": 912115373,
+ "offset": 912115374,
  "aktif": {
-  "no": "A-036",
+  "no": "A-037",
   "secenekler": [
-   "Evet, 5 renk + 3 desen (öneri)",
-   "Yalnız 3 renk, desen yok",
-   "Daha çok renk (8) + desen"
+   "İlk tutunuşa kadar (uygulandı)",
+   "Yalnız başlangıç, beklerken dolsun",
+   "Tüm durak boyunca en fazla %70"
   ],
-  "mesaj": 194
+  "mesaj": 197
  },
- "kuyruk": [
-  {
-   "no": "A-037",
-   "metin": "Dolmuşu kaçırınca %70 kol cezası ne kadar sürsün?",
-   "secenekler": [
-    "İlk tutunuşa kadar (uygulandı)",
-    "Yalnız başlangıç, beklerken dolsun",
-    "Tüm durak boyunca en fazla %70"
-   ]
-  }
- ]
+ "kuyruk": []
 }
