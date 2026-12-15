@@ -1,24 +1,14 @@
 {
  "chat_id": 1583012269,
- "offset": 912115370,
+ "offset": 912115371,
  "aktif": {
-  "no": "A-032",
+  "no": "A-033",
   "secenekler": [
-   "Ostim'e her varışta, kısa (öneri)",
-   "Yalnız hattı ilk bitirişte",
-   "İlk bitirişte uzun, sonra kısa"
+   "Duraklar listesi açılsın (eksik yıldızı seçsin)",
+   "Durak 1'den baştan (şimdiki)",
+   "Ana menü"
   ],
-  "mesaj": 182
+  "mesaj": 185
  },
- "kuyruk": [
-  {
-   "no": "A-033",
-   "metin": "Hat bitince (Ostim, HAT TAMAM kartı) ekrana dokununca ne olsun?",
-   "secenekler": [
-    "Duraklar listesi açılsın (eksik yıldızı seçsin)",
-    "Durak 1'den baştan (şimdiki)",
-    "Ana menü"
-   ]
-  }
- ]
+ "kuyruk": []
 }
