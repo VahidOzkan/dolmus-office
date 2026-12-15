@@ -1,5 +1,6 @@
 # Uygulama Ofisi botu: Vahid'in Telegram cevaplarını canlı dinler (her çalışma ~5,75 saat),
-# cevabı anında kaydeder ve sıradaki soruyu gönderir. Anahtar: Secrets → TELEGRAM_BOT_TOKEN.
+# cevabı anında kaydeder ve sıradaki soruyu gönderir. Bitince bir sonrakini kendisi başlatır
+# (GitHub'ın zamanlayıcısı güvenilir değil; dinleyici kesintisiz kalsın). Anahtar: Secrets → TELEGRAM_BOT_TOKEN.
 name: Telegram dinleyici
 on:
   schedule:
@@ -7,6 +8,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: telegram
   cancel-in-progress: false
@@ -25,3 +27,8 @@ jobs:
           git config user.email "ofis@users.noreply.github.com"
           if [ -z "$TELEGRAM_BOT_TOKEN" ]; then echo "TELEGRAM_BOT_TOKEN eklenmemiş"; exit 0; fi
           python3 telegram/telegram.py surekli 20400
+      - name: Sonraki dinleyiciyi başlat
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run telegram.yml -R ${{ github.repository }} --ref main
