@@ -177,30 +177,30 @@
   "no": "A-029",
   "cevap": "Evet, ani frendeki gibi kısa (öneri)",
   "zaman": 1797321513,
-  "islendi": false
+  "islendi": true
  },
  {
   "no": "A-030",
   "cevap": "İlk denemede ve durak değişince; tekrar denemede atlanır",
   "zaman": 1797323799,
-  "islendi": false
+  "islendi": true
  },
  {
   "no": "A-031",
   "cevap": "Durağa varılana kadar her girişte",
   "zaman": 1797323841,
-  "islendi": false
+  "islendi": true
  },
  {
   "no": "A-032",
   "cevap": "Ostim'e her varışta, kısa (öneri)",
   "zaman": 1797323851,
-  "islendi": false
+  "islendi": true
  },
  {
   "no": "A-033",
   "cevap": "Duraklar listesi açılsın (eksik yıldızı seçsin)",
   "zaman": 1797323858,
-  "islendi": false
+  "islendi": true
  }
 ]
