@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T14:18+03:00",
+ "guncelleme": "2026-12-15T16:42+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-15T10:51+03:00"
+   "durum": "Çalışıyor",
+   "is": "Arayüz turu: menü iyileştirmeleri",
+   "zaman": "2026-12-15T16:42+03:00"
   },
   {
    "id": "sanat",
@@ -67,142 +67,10 @@
  ],
  "olaylar": [
   {
-   "zaman": "2026-12-15T14:18+03:00",
-   "ad": "Mimar",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-15T14:17+03:00",
-   "ad": "Mimar",
-   "durum": "Bekliyor",
-   "is": "A-034 onayı bekleniyor"
-  },
-  {
-   "zaman": "2026-12-15T14:14+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-15T14:14+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-23 best_dogrula incelemesi"
-  },
-  {
-   "zaman": "2026-12-15T14:11+03:00",
-   "ad": "Mimar",
-   "durum": "Çalışıyor",
-   "is": "Mimari düzen önerisi"
-  },
-  {
-   "zaman": "2026-12-15T12:49+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-15T12:48+03:00",
-   "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-15T12:48+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-15T12:48+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-15T12:43+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Beş durak testleri"
-  },
-  {
-   "zaman": "2026-12-15T12:43+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-115/T-116 incelemesi"
-  },
-  {
-   "zaman": "2026-12-15T12:40+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "Giriş tekrarı ve hat sonu akışı"
-  },
-  {
-   "zaman": "2026-12-15T12:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu"
-  },
-  {
-   "zaman": "2026-12-15T10:51+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-15T10:46+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-15T10:45+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-103/T-99 inceleme"
-  },
-  {
-   "zaman": "2026-12-15T10:42+03:00",
+   "zaman": "2026-12-15T16:42+03:00",
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
-   "is": "Arayüz turu: menü ekranları"
-  },
-  {
-   "zaman": "2026-12-15T09:54+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-15T09:53+03:00",
-   "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-15T09:53+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-15T09:44+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-101 inceleme"
-  },
-  {
-   "zaman": "2026-12-15T09:44+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Durak 5 testleri"
-  },
-  {
-   "zaman": "2026-12-15T09:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi"
+   "is": "Arayüz turu: menü iyileştirmeleri"
   },
   {
    "zaman": "2026-12-14T22:18+03:00",
@@ -425,6 +293,138 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-87 inceleme"
+  },
+  {
+   "zaman": "2026-12-14T12:45+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-14T12:38+03:00",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: görev seçimi"
+  },
+  {
+   "zaman": "2026-12-14T10:51+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-14T10:48+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-14T10:46+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-86/T-95 inceleme"
+  },
+  {
+   "zaman": "2026-12-14T10:42+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Çalışıyor",
+   "is": "Arayüz turu: menü ve ekranlar"
+  },
+  {
+   "zaman": "2026-12-14T09:43+03:00",
+   "ad": "Koordinatör",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-14T09:43+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-14T09:43+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-14T09:43+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-14T09:41+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-14T09:40+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-85 inceleme"
+  },
+  {
+   "zaman": "2026-12-14T09:40+03:00",
+   "ad": "Testçi",
+   "durum": "Çalışıyor",
+   "is": "testler.sh"
+  },
+  {
+   "zaman": "2026-12-14T09:40+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-85 incelemesi"
+  },
+  {
+   "zaman": "2026-12-14T09:40+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-14T09:40+03:00",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "T-85 uyarı binmesi"
+  },
+  {
+   "zaman": "2026-12-14T09:40+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Çalışıyor",
+   "is": "Durak 4 uyarı aralıkları"
+  },
+  {
+   "zaman": "2026-12-14T09:38+03:00",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: görev seçimi"
+  },
+  {
+   "zaman": "2026-12-13T21:52+03:00",
+   "ad": "Koordinatör",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-13T21:52+03:00",
+   "ad": "Sanatçı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-13T21:52+03:00",
+   "ad": "Oynanışçı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-13T21:52+03:00",
+   "ad": "Oyun Yönetmeni",
+   "durum": "Boşta",
+   "is": ""
   }
  ]
 }
