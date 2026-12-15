@@ -1,14 +1,6 @@
 {
  "chat_id": 1583012269,
- "offset": 912115374,
- "aktif": {
-  "no": "A-037",
-  "secenekler": [
-   "İlk tutunuşa kadar (uygulandı)",
-   "Yalnız başlangıç, beklerken dolsun",
-   "Tüm durak boyunca en fazla %70"
-  ],
-  "mesaj": 197
- },
+ "offset": 912115375,
+ "aktif": null,
  "kuyruk": []
 }
