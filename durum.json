@@ -68,6 +68,12 @@
  "olaylar": [
   {
    "zaman": "2026-12-15T20:21+03:00",
+   "ad": "Performanscı",
+   "durum": "Çalışıyor",
+   "is": "Performans taraması"
+  },
+  {
+   "zaman": "2026-12-15T20:21+03:00",
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "Son değişiklikleri inceliyor"
@@ -416,12 +422,6 @@
   },
   {
    "zaman": "2026-12-14T09:43+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-14T09:41+03:00",
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
