@@ -19,6 +19,15 @@
     "Yalnız 3 renk, desen yok",
     "Daha çok renk (8) + desen"
    ]
+  },
+  {
+   "no": "A-037",
+   "metin": "Dolmuşu kaçırınca %70 kol cezası ne kadar sürsün?",
+   "secenekler": [
+    "İlk tutunuşa kadar (uygulandı)",
+    "Yalnız başlangıç, beklerken dolsun",
+    "Tüm durak boyunca en fazla %70"
+   ]
   }
  ]
 }
