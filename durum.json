@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T14:14+03:00",
+ "guncelleme": "2026-12-15T14:17+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -18,9 +18,9 @@
   {
    "id": "mimar",
    "ad": "Mimar",
-   "durum": "Çalışıyor",
-   "is": "Mimari düzen önerisi",
-   "zaman": "2026-12-15T14:11+03:00"
+   "durum": "Bekliyor",
+   "is": "A-034 onayı bekleniyor",
+   "zaman": "2026-12-15T14:17+03:00"
   },
   {
    "id": "oynanis",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-15T14:17+03:00",
+   "ad": "Mimar",
+   "durum": "Bekliyor",
+   "is": "A-034 onayı bekleniyor"
+  },
   {
    "zaman": "2026-12-15T14:14+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Oynanışçı",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-14T12:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi"
   }
  ]
 }
