@@ -1,24 +1,16 @@
 {
  "chat_id": 1583012269,
- "offset": 912115367,
+ "offset": 912115368,
  "aktif": {
-  "no": "A-029",
+  "no": "A-030",
   "secenekler": [
-   "Evet, ani frendeki gibi kısa (öneri)",
-   "Hayır, yalnız ani fren ve düşüş"
+   "İlk denemede ve durak değişince; tekrar denemede atlanır",
+   "Her denemede (dokunarak geçilir)",
+   "Yalnız durağın ilk açılışında, bir kez"
   ],
-  "mesaj": 172
+  "mesaj": 176
  },
  "kuyruk": [
-  {
-   "no": "A-030",
-   "metin": "Giriş sahnesi (D-045) ne zaman gösterilsin? Düşüp tekrar deneyince de her seferinde mi?",
-   "secenekler": [
-    "İlk denemede ve durak değişince; tekrar denemede atlanır",
-    "Her denemede (dokunarak geçilir)",
-    "Yalnız durağın ilk açılışında, bir kez"
-   ]
-  },
   {
    "no": "A-031",
    "metin": "Giriş sahnesindeki YENİ! olay etiketi (Durak 4: ÇUKUR · ANİ ŞERİT) ne zaman görünsün?",
