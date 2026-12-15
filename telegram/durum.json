@@ -1,25 +1,16 @@
 {
  "chat_id": 1583012269,
- "offset": 912115368,
+ "offset": 912115369,
  "aktif": {
-  "no": "A-030",
+  "no": "A-031",
   "secenekler": [
-   "İlk denemede ve durak değişince; tekrar denemede atlanır",
-   "Her denemede (dokunarak geçilir)",
-   "Yalnız durağın ilk açılışında, bir kez"
+   "Durağa varılana kadar her girişte",
+   "Yalnız durağın ilk denemesinde",
+   "Hiç gösterilmesin"
   ],
-  "mesaj": 176
+  "mesaj": 179
  },
  "kuyruk": [
-  {
-   "no": "A-031",
-   "metin": "Giriş sahnesindeki YENİ! olay etiketi (Durak 4: ÇUKUR · ANİ ŞERİT) ne zaman görünsün?",
-   "secenekler": [
-    "Durağa varılana kadar her girişte",
-    "Yalnız durağın ilk denemesinde",
-    "Hiç gösterilmesin"
-   ]
-  },
   {
    "no": "A-032",
    "metin": "Hat sonu kutlaması (konfeti + HAT TAMAM! + korna) ne zaman çıksın?",

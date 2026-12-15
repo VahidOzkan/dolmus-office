@@ -178,5 +178,11 @@
   "cevap": "Evet, ani frendeki gibi kısa (öneri)",
   "zaman": 1797321513,
   "islendi": false
+ },
+ {
+  "no": "A-030",
+  "cevap": "İlk denemede ve durak değişince; tekrar denemede atlanır",
+  "zaman": 1797323799,
+  "islendi": false
  }
 ]
