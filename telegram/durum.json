@@ -1,24 +1,15 @@
 {
  "chat_id": 1583012269,
- "offset": 912115366,
+ "offset": 912115367,
  "aktif": {
-  "no": "A-028",
+  "no": "A-029",
   "secenekler": [
-   "Durak 5 · Ostim: hattın son durağı (öneri)",
-   "Görsel cila: şehir, ışık, dış kamera",
-   "Yeni komedi: yolcular arası itişme zinciri"
+   "Evet, ani frendeki gibi kısa (öneri)",
+   "Hayır, yalnız ani fren ve düşüş"
   ],
-  "mesaj": 160
+  "mesaj": 169
  },
  "kuyruk": [
-  {
-   "no": "A-029",
-   "metin": "Ani şerit değiştirmede de kısa titreşim olsun mu?",
-   "secenekler": [
-    "Evet, ani frendeki gibi kısa (öneri)",
-    "Hayır, yalnız ani fren ve düşüş"
-   ]
-  },
   {
    "no": "A-030",
    "metin": "Giriş sahnesi (D-045) ne zaman gösterilsin? Düşüp tekrar deneyince de her seferinde mi?",
