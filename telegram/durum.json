@@ -1,6 +1,14 @@
 {
  "chat_id": 1583012269,
  "offset": 912115372,
- "aktif": null,
+ "aktif": {
+  "no": "A-035",
+  "secenekler": [
+   "AYARLAR'ın yanında, yan yana (öneri)",
+   "Dördüncü tam boy düğme",
+   "Sağ üstte küçük simge"
+  ],
+  "mesaj": 189
+ },
  "kuyruk": []
 }
