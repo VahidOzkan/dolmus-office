@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-115/T-116 incelemesi",
-   "zaman": "2026-12-15T12:43+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-15T12:48+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-15T12:48+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-15T12:48+03:00",
    "ad": "Oynanışçı",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-14T09:43+03:00",
    "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-14T09:43+03:00",
-   "ad": "Oynanışçı",
    "durum": "Boşta",
    "is": ""
   }
