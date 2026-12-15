@@ -1,14 +1,6 @@
 {
  "chat_id": 1583012269,
- "offset": 912115371,
- "aktif": {
-  "no": "A-033",
-  "secenekler": [
-   "Duraklar listesi açılsın (eksik yıldızı seçsin)",
-   "Durak 1'den baştan (şimdiki)",
-   "Ana menü"
-  ],
-  "mesaj": 185
- },
+ "offset": 912115372,
+ "aktif": null,
  "kuyruk": []
 }
