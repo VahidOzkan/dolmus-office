@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T18:54+03:00",
+ "guncelleme": "2026-12-15T20:21+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -53,19 +53,25 @@
   {
    "id": "performans",
    "ad": "Performanscı",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-14T20:24+03:00"
+   "durum": "Çalışıyor",
+   "is": "Performans taraması",
+   "zaman": "2026-12-15T20:21+03:00"
   },
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-15T18:54+03:00"
+   "durum": "Çalışıyor",
+   "is": "Son değişiklikleri inceliyor",
+   "zaman": "2026-12-15T20:21+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-15T20:21+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "Son değişiklikleri inceliyor"
+  },
   {
    "zaman": "2026-12-15T18:54+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-14T09:40+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-85 inceleme"
   }
  ]
 }
