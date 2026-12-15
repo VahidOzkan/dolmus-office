@@ -184,5 +184,11 @@
   "cevap": "İlk denemede ve durak değişince; tekrar denemede atlanır",
   "zaman": 1797323799,
   "islendi": false
+ },
+ {
+  "no": "A-031",
+  "cevap": "Durağa varılana kadar her girişte",
+  "zaman": 1797323841,
+  "islendi": false
  }
 ]

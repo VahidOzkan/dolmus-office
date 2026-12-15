@@ -1,25 +1,16 @@
 {
  "chat_id": 1583012269,
- "offset": 912115369,
+ "offset": 912115370,
  "aktif": {
-  "no": "A-031",
+  "no": "A-032",
   "secenekler": [
-   "Durağa varılana kadar her girişte",
-   "Yalnız durağın ilk denemesinde",
-   "Hiç gösterilmesin"
+   "Ostim'e her varışta, kısa (öneri)",
+   "Yalnız hattı ilk bitirişte",
+   "İlk bitirişte uzun, sonra kısa"
   ],
-  "mesaj": 179
+  "mesaj": 182
  },
  "kuyruk": [
-  {
-   "no": "A-032",
-   "metin": "Hat sonu kutlaması (konfeti + HAT TAMAM! + korna) ne zaman çıksın?",
-   "secenekler": [
-    "Ostim'e her varışta, kısa (öneri)",
-    "Yalnız hattı ilk bitirişte",
-    "İlk bitirişte uzun, sonra kısa"
-   ]
-  },
   {
    "no": "A-033",
    "metin": "Hat bitince (Ostim, HAT TAMAM kartı) ekrana dokununca ne olsun?",
