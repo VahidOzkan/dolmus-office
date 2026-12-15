@@ -1,25 +1,16 @@
 {
  "chat_id": 1583012269,
- "offset": 912115372,
+ "offset": 912115373,
  "aktif": {
-  "no": "A-035",
+  "no": "A-036",
   "secenekler": [
-   "AYARLAR'ın yanında, yan yana (öneri)",
-   "Dördüncü tam boy düğme",
-   "Sağ üstte küçük simge"
+   "Evet, 5 renk + 3 desen (öneri)",
+   "Yalnız 3 renk, desen yok",
+   "Daha çok renk (8) + desen"
   ],
-  "mesaj": 189
+  "mesaj": 194
  },
  "kuyruk": [
-  {
-   "no": "A-036",
-   "metin": "Garajda dolmuş renkleri: 5 renk (Ankara mavisi, Kiraz, Çimen, Portakal, Erik) + 3 desen (Düz, Şeritli, Ekose perde) uygun mu?",
-   "secenekler": [
-    "Evet, 5 renk + 3 desen (öneri)",
-    "Yalnız 3 renk, desen yok",
-    "Daha çok renk (8) + desen"
-   ]
-  },
   {
    "no": "A-037",
    "metin": "Dolmuşu kaçırınca %70 kol cezası ne kadar sürsün?",
