@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-14T22:18+03:00",
+ "guncelleme": "2026-12-15T09:38+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-14T22:18+03:00"
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: görev seçimi",
+   "zaman": "2026-12-15T09:38+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-15T09:38+03:00",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: görev seçimi"
+  },
   {
    "zaman": "2026-12-14T22:18+03:00",
    "ad": "Koordinatör",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-13T21:52+03:00",
    "ad": "Oyun Yönetmeni",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-13T21:52+03:00",
-   "ad": "Testçi",
    "durum": "Boşta",
    "is": ""
   }
