@@ -207,18 +207,18 @@
   "no": "A-035",
   "cevap": "AYARLAR'ın yanında, yan yana (öneri)",
   "zaman": 1797355530,
-  "islendi": false
+  "islendi": true
  },
  {
   "no": "A-036",
   "cevap": "Evet, 5 renk + 3 desen (öneri)",
   "zaman": 1797355533,
-  "islendi": false
+  "islendi": true
  },
  {
   "no": "A-037",
   "cevap": "İlk tutunuşa kadar (uygulandı)",
   "zaman": 1797355536,
-  "islendi": false
+  "islendi": true
  }
 ]
