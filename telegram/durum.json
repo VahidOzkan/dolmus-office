@@ -27,6 +27,15 @@
     "Yalnız durağın ilk denemesinde",
     "Hiç gösterilmesin"
    ]
+  },
+  {
+   "no": "A-032",
+   "metin": "Hat sonu kutlaması (konfeti + HAT TAMAM! + korna) ne zaman çıksın?",
+   "secenekler": [
+    "Ostim'e her varışta, kısa (öneri)",
+    "Yalnız hattı ilk bitirişte",
+    "İlk bitirişte uzun, sonra kısa"
+   ]
   }
  ]
 }
