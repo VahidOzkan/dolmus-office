@@ -19,6 +19,15 @@
     "Açık kalsın (bugünkü görünüm)",
     "Yalnız Yüksek kalitede açık"
    ]
+  },
+  {
+   "no": "A-040",
+   "metin": "Hat bitince (Ostim → Duraklar) ana ekrandaki BAŞLA hangi durağı başlatsın?",
+   "secenekler": [
+    "Yıldızı eksik ilk durak (öneri)",
+    "Ostim'de kalsın",
+    "Durak 1 (baştan)"
+   ]
   }
  ]
 }
