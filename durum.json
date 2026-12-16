@@ -5,8 +5,8 @@
    "id": "koordinator",
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi",
-   "zaman": "2026-12-16T12:38+03:00"
+   "is": "Oyun turu: T-93 dokular",
+   "zaman": "2026-12-16T12:39+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-16T12:39+03:00",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "Oyun turu: T-93 dokular"
+  },
   {
    "zaman": "2026-12-16T12:39+03:00",
    "ad": "Sanatçı",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-14T18:52+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-91/T-96 kod inceleme"
   }
  ]
 }
