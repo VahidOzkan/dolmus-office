@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-15T21:53+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-120, T-102 incelemesi",
+   "zaman": "2026-12-16T09:44+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-16T09:44+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-120, T-102 incelemesi"
+  },
   {
    "zaman": "2026-12-16T09:44+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Mimar",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-14T14:11+03:00",
-   "ad": "Mimar",
-   "durum": "Çalışıyor",
-   "is": "Teknik borç turu"
   }
  ]
 }
