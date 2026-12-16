@@ -1,24 +1,14 @@
 {
  "chat_id": 1583012269,
- "offset": 912115376,
+ "offset": 912115377,
  "aktif": {
-  "no": "A-039",
+  "no": "A-040",
   "secenekler": [
-   "Kapat (20 gölge çizimi az, fark zor görülür)",
-   "Açık kalsın (bugünkü görünüm)",
-   "Yalnız Yüksek kalitede açık"
+   "Yıldızı eksik ilk durak (öneri)",
+   "Ostim'de kalsın",
+   "Durak 1 (baştan)"
   ],
-  "mesaj": 208
+  "mesaj": 211
  },
- "kuyruk": [
-  {
-   "no": "A-040",
-   "metin": "Hat bitince (Ostim → Duraklar) ana ekrandaki BAŞLA hangi durağı başlatsın?",
-   "secenekler": [
-    "Yıldızı eksik ilk durak (öneri)",
-    "Ostim'de kalsın",
-    "Durak 1 (baştan)"
-   ]
-  }
- ]
+ "kuyruk": []
 }
