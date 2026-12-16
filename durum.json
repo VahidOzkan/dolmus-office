@@ -61,11 +61,17 @@
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
-   "is": "T-93 doku incelemesi",
+   "is": "T-93 doku inceleme",
    "zaman": "2026-12-16T12:53+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-16T12:53+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-93 doku inceleme"
+  },
   {
    "zaman": "2026-12-16T12:53+03:00",
    "ad": "Testçi",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-14T19:00+03:00",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-14T19:00+03:00",
-   "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
   }
