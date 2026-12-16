@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T14:11+03:00",
+ "guncelleme": "2026-12-16T14:20+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -18,9 +18,9 @@
   {
    "id": "mimar",
    "ad": "Mimar",
-   "durum": "Çalışıyor",
-   "is": "Kayıt düzeni",
-   "zaman": "2026-12-16T14:11+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-16T14:20+03:00"
   },
   {
    "id": "oynanis",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-16T14:20+03:00",
+   "ad": "Mimar",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-16T14:11+03:00",
    "ad": "Mimar",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
    "is": "Oyun turu: dış araç modelleri"
-  },
-  {
-   "zaman": "2026-12-14T21:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi"
   }
  ]
 }
