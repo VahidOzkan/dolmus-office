@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-120, T-102 incelemesi",
-   "zaman": "2026-12-16T09:44+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-16T09:47+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-16T09:47+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-16T09:47+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "B-026 + T-97 inceleme"
-  },
-  {
-   "zaman": "2026-12-14T16:43+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Giriş sahnesi arayüzü: MOLA hatası ve yeni olay tanıtımı"
   }
  ]
 }
