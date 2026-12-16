@@ -62,10 +62,16 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-16T18:46+03:00"
+   "zaman": "2026-12-16T18:47+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-16T18:47+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-16T18:47+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
    "is": "T-105 dolmuşu yakala"
-  },
-  {
-   "zaman": "2026-12-15T18:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi"
   }
  ]
 }
