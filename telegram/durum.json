@@ -1,25 +1,16 @@
 {
  "chat_id": 1583012269,
- "offset": 912115375,
+ "offset": 912115376,
  "aktif": {
-  "no": "A-038",
+  "no": "A-039",
   "secenekler": [
-   "Koyu tonlar, Ankara mavisi koyu kalır (uygulandı)",
-   "Menüdeki parlak renklerin aynısı",
-   "Koyu ama Portakal/Çimen daha parlak"
+   "Kapat (20 gölge çizimi az, fark zor görülür)",
+   "Açık kalsın (bugünkü görünüm)",
+   "Yalnız Yüksek kalitede açık"
   ],
-  "mesaj": 200
+  "mesaj": 208
  },
  "kuyruk": [
-  {
-   "no": "A-039",
-   "metin": "Kabindeki askılar gölge düşürsün mü? (FPS için)",
-   "secenekler": [
-    "Kapat (20 gölge çizimi az, fark zor görülür)",
-    "Açık kalsın (bugünkü görünüm)",
-    "Yalnız Yüksek kalitede açık"
-   ]
-  },
   {
    "no": "A-040",
    "metin": "Hat bitince (Ostim → Duraklar) ana ekrandaki BAŞLA hangi durağı başlatsın?",
