@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T14:20+03:00",
+ "guncelleme": "2026-12-16T16:43+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-16T10:50+03:00"
+   "durum": "Çalışıyor",
+   "is": "Menü ve garaj iyileştirmeleri",
+   "zaman": "2026-12-16T16:43+03:00"
   },
   {
    "id": "sanat",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-16T16:43+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Çalışıyor",
+   "is": "Menü ve garaj iyileştirmeleri"
+  },
   {
    "zaman": "2026-12-16T14:20+03:00",
    "ad": "Mimar",
@@ -419,12 +425,6 @@
    "ad": "Sanatçı",
    "durum": "Çalışıyor",
    "is": "Dış araç modelleri"
-  },
-  {
-   "zaman": "2026-12-14T21:39+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: dış araç modelleri"
   }
  ]
 }
