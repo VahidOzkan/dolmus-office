@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T09:44+03:00",
+ "guncelleme": "2026-12-16T09:47+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Testler: 5 durak × 5 bot + başsız",
-   "zaman": "2026-12-16T09:44+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-16T09:47+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-16T09:47+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-16T09:44+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "Giriş sahnesi arayüzü: MOLA hatası ve yeni olay tanıtımı"
-  },
-  {
-   "zaman": "2026-12-14T14:17+03:00",
-   "ad": "Mimar",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
