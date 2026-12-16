@@ -10,5 +10,15 @@
   ],
   "mesaj": 200
  },
- "kuyruk": []
+ "kuyruk": [
+  {
+   "no": "A-039",
+   "metin": "Kabindeki askılar gölge düşürsün mü? (FPS için)",
+   "secenekler": [
+    "Kapat (20 gölge çizimi az, fark zor görülür)",
+    "Açık kalsın (bugünkü görünüm)",
+    "Yalnız Yüksek kalitede açık"
+   ]
+  }
+ ]
 }
