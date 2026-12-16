@@ -225,18 +225,18 @@
   "no": "A-038",
   "cevap": "Koyu tonlar, Ankara mavisi koyu kalır (uygulandı)",
   "zaman": 1797421123,
-  "islendi": false
+  "islendi": true
  },
  {
   "no": "A-039",
   "cevap": "Kapat (20 gölge çizimi az, fark zor görülür)",
   "zaman": 1797421129,
-  "islendi": false
+  "islendi": true
  },
  {
   "no": "A-040",
   "cevap": "Yıldızı eksik ilk durak (öneri)",
   "zaman": 1797421133,
-  "islendi": false
+  "islendi": true
  }
 ]
