@@ -53,9 +53,9 @@
   {
    "id": "performans",
    "ad": "Performanscı",
-   "durum": "Çalışıyor",
-   "is": "Performans taraması",
-   "zaman": "2026-12-17T20:21+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-17T20:27+03:00"
   },
   {
    "id": "kod-inceleyici",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-17T20:27+03:00",
+   "ad": "Performanscı",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-17T20:27+03:00",
    "ad": "Kod İnceleyici",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-16T18:47+03:00",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-16T18:47+03:00",
-   "ad": "Sanatçı",
    "durum": "Boşta",
    "is": ""
   }
