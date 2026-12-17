@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T12:48+03:00",
+ "guncelleme": "2026-12-17T12:49+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-93 pah P3 incelemesi",
-   "zaman": "2026-12-17T12:48+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-17T12:49+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-17T12:49+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-17T12:48+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
    "is": "Oyun turu: görev seçimi"
-  },
-  {
-   "zaman": "2026-12-16T10:50+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
