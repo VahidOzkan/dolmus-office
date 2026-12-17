@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T14:12+03:00",
+ "guncelleme": "2026-12-17T14:19+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -18,9 +18,9 @@
   {
    "id": "mimar",
    "ad": "Mimar",
-   "durum": "Çalışıyor",
-   "is": "Sahne düzeni: dolmuş sahnesi",
-   "zaman": "2026-12-17T14:12+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-17T14:19+03:00"
   },
   {
    "id": "oynanis",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-17T14:19+03:00",
+   "ad": "Mimar",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-17T14:12+03:00",
    "ad": "Mimar",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-16T12:53+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-93 doku inceleme"
   }
  ]
 }
