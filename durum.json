@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-17T10:49+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-93 pah önbelleği ve AO bandı incelemesi",
+   "zaman": "2026-12-17T12:47+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-17T12:47+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-93 pah önbelleği ve AO bandı incelemesi"
+  },
   {
    "zaman": "2026-12-17T12:47+03:00",
    "ad": "Sanatçı",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-121/T-122 inceleme"
-  },
-  {
-   "zaman": "2026-12-16T10:42+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Arayüz turu: menü ve ekran iyileştirmeleri"
   }
  ]
 }
