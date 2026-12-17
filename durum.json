@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T09:53+03:00",
+ "guncelleme": "2026-12-17T09:58+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu incelemesi",
-   "zaman": "2026-12-17T09:53+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-17T09:58+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-17T09:58+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-17T09:53+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Oynanışçı",
    "durum": "Çalışıyor",
    "is": "Son durak kornası (T-102)"
-  },
-  {
-   "zaman": "2026-12-16T09:39+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Çalışıyor",
-   "is": "Askı çizim çağrıları (T-120)"
   }
  ]
 }
