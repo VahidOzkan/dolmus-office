@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T20:21+03:00",
+ "guncelleme": "2026-12-17T20:27+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "Son değişiklikleri inceliyor",
-   "zaman": "2026-12-17T20:21+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-17T20:27+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-17T20:27+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-17T20:21+03:00",
    "ad": "Performanscı",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-16T18:47+03:00",
    "ad": "Sanatçı",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-16T18:46+03:00",
-   "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
   }
