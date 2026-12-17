@@ -17,6 +17,14 @@
     "Kalsın",
     "Geri al"
    ]
+  },
+  {
+   "no": "A-037",
+   "metin": "Ajan kendi karar verdi: kız karakter at kuyruğu + sarı kurdele, kıyafet renginde kısa elbise. Kalsın mı?",
+   "secenekler": [
+    "Kalsın",
+    "Değiştir"
+   ]
   }
  ]
 }
