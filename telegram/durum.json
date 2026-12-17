@@ -9,5 +9,14 @@
   ],
   "mesaj": 229
  },
- "kuyruk": []
+ "kuyruk": [
+  {
+   "no": "A-036",
+   "metin": "Ajan kendi karar verdi: 3'ten az yıldızda varış kartında sarı TEKRAR düğmesi. Kalsın mı?",
+   "secenekler": [
+    "Kalsın",
+    "Geri al"
+   ]
+  }
+ ]
 }
