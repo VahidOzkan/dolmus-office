@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T18:42+03:00",
+ "guncelleme": "2026-12-17T18:45+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -39,9 +39,9 @@
   {
    "id": "sanat",
    "ad": "Sanatçı",
-   "durum": "Çalışıyor",
-   "is": "T-107 karakter render",
-   "zaman": "2026-12-17T18:42+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-17T18:45+03:00"
   },
   {
    "id": "test",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-17T18:45+03:00",
+   "ad": "Sanatçı",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-17T18:42+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-16T16:43+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Menü ve garaj iyileştirmeleri"
   }
  ]
 }
