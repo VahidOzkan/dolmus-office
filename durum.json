@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-17T16:50+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-107 inceleme",
+   "zaman": "2026-12-17T18:42+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-17T18:42+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-107 inceleme"
+  },
   {
    "zaman": "2026-12-17T18:42+03:00",
    "ad": "Sanatçı",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "Menü ve garaj iyileştirmeleri"
-  },
-  {
-   "zaman": "2026-12-16T14:20+03:00",
-   "ad": "Mimar",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
