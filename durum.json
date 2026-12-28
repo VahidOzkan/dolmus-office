@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T16:42+03:00",
+ "guncelleme": "2026-12-28T16:54+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Garaj önizlemesi 3B",
-   "zaman": "2026-12-28T16:42+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-28T16:54+03:00"
   },
   {
    "id": "sanat",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-28T16:54+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-28T16:42+03:00",
    "ad": "Arayüzcü",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-93 pah P3 incelemesi"
-  },
-  {
-   "zaman": "2026-12-17T12:47+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Test paketi"
   }
  ]
 }
