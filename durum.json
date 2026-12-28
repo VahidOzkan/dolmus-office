@@ -61,11 +61,17 @@
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
-   "is": "Model betiği incelemesi",
+   "is": "T-132 üçgen azaltma diff incelemesi",
    "zaman": "2026-12-28T21:48+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-28T21:48+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-132 üçgen azaltma diff incelemesi"
+  },
   {
    "zaman": "2026-12-28T21:48+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "Arayüz ekranları"
-  },
-  {
-   "zaman": "2026-12-17T14:19+03:00",
-   "ad": "Mimar",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
