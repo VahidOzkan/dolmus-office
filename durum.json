@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-28T11:40+03:00"
+   "durum": "Çalışıyor",
+   "is": "Model incelemesi",
+   "zaman": "2026-12-28T13:48+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-28T13:48+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "Model incelemesi"
+  },
   {
    "zaman": "2026-12-28T13:48+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "Mağaza görseli ve giriş yönergesi"
-  },
-  {
-   "zaman": "2026-12-17T09:59+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
