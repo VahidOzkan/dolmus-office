@@ -5,7 +5,7 @@
    "id": "koordinator",
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
-   "is": "Grafik görevi seçiliyor",
+   "is": "Trafik araçları (T-137)",
    "zaman": "2026-12-28T09:38+03:00"
   },
   {
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-28T09:38+03:00",
+   "ad": "Koordinatör",
+   "durum": "Çalışıyor",
+   "is": "Trafik araçları (T-137)"
+  },
   {
    "zaman": "2026-12-28T09:38+03:00",
    "ad": "Sanatçı",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "Son değişiklikleri inceliyor"
-  },
-  {
-   "zaman": "2026-12-16T18:47+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
