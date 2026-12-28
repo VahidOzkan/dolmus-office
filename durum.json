@@ -62,10 +62,16 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-28T10:35+03:00"
+   "zaman": "2026-12-28T11:40+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-28T11:40+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-28T11:40+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "Oyun turu incelemesi"
-  },
-  {
-   "zaman": "2026-12-17T09:53+03:00",
-   "ad": "Oynanışçı",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
