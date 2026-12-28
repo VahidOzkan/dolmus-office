@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-28T13:56+03:00"
+   "durum": "Çalışıyor",
+   "is": "Bot ve birim testleri",
+   "zaman": "2026-12-28T21:48+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-28T21:48+03:00",
+   "ad": "Testçi",
+   "durum": "Çalışıyor",
+   "is": "Bot ve birim testleri"
+  },
   {
    "zaman": "2026-12-28T21:48+03:00",
    "ad": "Sanatçı",
@@ -419,12 +425,6 @@
    "ad": "Mimar",
    "durum": "Çalışıyor",
    "is": "Sahne düzeni: dolmuş sahnesi"
-  },
-  {
-   "zaman": "2026-12-17T13:00+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
