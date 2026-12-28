@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-28T20:27+03:00"
+   "durum": "Çalışıyor",
+   "is": "Model betiği incelemesi",
+   "zaman": "2026-12-28T21:48+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-28T21:48+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "Model betiği incelemesi"
+  },
   {
    "zaman": "2026-12-28T21:48+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Mimar",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-17T14:12+03:00",
-   "ad": "Mimar",
-   "durum": "Çalışıyor",
-   "is": "Sahne düzeni: dolmuş sahnesi"
   }
  ]
 }
