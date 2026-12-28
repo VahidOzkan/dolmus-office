@@ -62,10 +62,16 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2026-12-28T13:54+03:00"
+   "zaman": "2026-12-28T13:56+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-28T13:56+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-28T13:56+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-93 pah önbelleği ve AO bandı incelemesi"
-  },
-  {
-   "zaman": "2026-12-17T12:47+03:00",
-   "ad": "Sanatçı",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
