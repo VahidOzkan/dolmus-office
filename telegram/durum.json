@@ -10,5 +10,14 @@
   ],
   "mesaj": 245
  },
- "kuyruk": []
+ "kuyruk": [
+  {
+   "no": "A-043",
+   "metin": "Trafik araçlarında arka lambanın beyaz geri vites camı gündüz de yanıyor. Ne olsun?",
+   "secenekler": [
+    "Geri lambası yanmasın, mat kalsın",
+    "O da yansın (şimdiki hâl)"
+   ]
+  }
+ ]
 }
