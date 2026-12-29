@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T13:39+03:00",
+ "guncelleme": "2026-12-29T13:41+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-29T09:54+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-139 koltuk/askı incelemesi",
+   "zaman": "2026-12-29T13:41+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-29T13:41+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-139 koltuk/askı incelemesi"
+  },
   {
    "zaman": "2026-12-29T13:39+03:00",
    "ad": "Sanatçı",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
    "is": "Grafik görevi seçiliyor"
-  },
-  {
-   "zaman": "2026-12-17T20:27+03:00",
-   "ad": "Performanscı",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
