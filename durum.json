@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T21:38+03:00",
+ "guncelleme": "2026-12-29T21:43+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-29T13:49+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-140 testleri",
+   "zaman": "2026-12-29T21:43+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-29T21:43+03:00",
+   "ad": "Testçi",
+   "durum": "Çalışıyor",
+   "is": "T-140 testleri"
+  },
   {
    "zaman": "2026-12-29T21:38+03:00",
    "ad": "Koordinatör",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
    "is": "Araç gövdeleri baştan (T-146)"
-  },
-  {
-   "zaman": "2026-12-28T10:35+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
