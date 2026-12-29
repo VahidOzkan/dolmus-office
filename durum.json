@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T16:42+03:00",
+ "guncelleme": "2026-12-29T16:50+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-29T13:44+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-147 Garaj inceleme",
+   "zaman": "2026-12-29T16:50+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-29T16:50+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-147 Garaj inceleme"
+  },
   {
    "zaman": "2026-12-29T16:42+03:00",
    "ad": "Arayüzcü",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Çalışıyor",
    "is": "Trafik araçları 2. parça"
-  },
-  {
-   "zaman": "2026-12-28T10:03+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
