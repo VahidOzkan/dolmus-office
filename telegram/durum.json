@@ -18,6 +18,14 @@
     "Geri lambası yanmasın, mat kalsın",
     "O da yansın (şimdiki hâl)"
    ]
+  },
+  {
+   "no": "A-044",
+   "metin": "Araçların altına çamur/toz geldi. Garaj ekranındaki dolmuş da çamurlu görünsün mü?",
+   "secenekler": [
+    "Garaj'da temiz, oyunda çamurlu (öneri)",
+    "Garaj'da da çamurlu"
+   ]
   }
  ]
 }
