@@ -26,6 +26,15 @@
     "Garaj'da temiz, oyunda çamurlu (öneri)",
     "Garaj'da da çamurlu"
    ]
+  },
+  {
+   "no": "A-045",
+   "metin": "Dolmuşun sinyal lambaları şimdi sabit hafif yanıyor. Ne olsun?",
+   "secenekler": [
+    "Durağa yanaşırken/kalkarken yanıp sönsün (öneri)",
+    "Hep sabit kalsın",
+    "Hiç yanmasın"
+   ]
   }
  ]
 }
