@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T13:57+03:00",
+ "guncelleme": "2026-12-30T16:42+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -33,8 +33,8 @@
    "id": "arayuz",
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
-   "is": "Arayüz turu: görev seçimi",
-   "zaman": "2026-12-29T16:42+03:00"
+   "is": "Garaj önizlemesi",
+   "zaman": "2026-12-30T16:42+03:00"
   },
   {
    "id": "sanat",
@@ -67,7 +67,67 @@
  ],
  "olaylar": [
   {
-   "zaman": "2026-12-30T13:57+03:00",
+   "zaman": "2026-12-30T16:42+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Çalışıyor",
+   "is": "Garaj önizlemesi"
+  },
+  {
+   "zaman": "2026-12-28T20:27+03:00",
+   "ad": "Performanscı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-28T20:27+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-28T20:21+03:00",
+   "ad": "Performanscı",
+   "durum": "Çalışıyor",
+   "is": "Performans taraması"
+  },
+  {
+   "zaman": "2026-12-28T20:21+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "Son değişiklikleri inceliyor"
+  },
+  {
+   "zaman": "2026-12-28T16:54+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-28T16:42+03:00",
+   "ad": "Arayüzcü",
+   "durum": "Çalışıyor",
+   "is": "Garaj önizlemesi 3B"
+  },
+  {
+   "zaman": "2026-12-28T13:56+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-28T13:56+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-28T13:56+03:00",
+   "ad": "Sanatçı",
+   "durum": "Boşta",
+   "is": ""
+  },
+  {
+   "zaman": "2026-12-28T13:56+03:00",
    "ad": "Koordinatör",
    "durum": "Boşta",
    "is": ""
@@ -375,54 +435,6 @@
   {
    "zaman": "2026-12-28T21:51+03:00",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-28T21:51+03:00",
-   "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-28T21:49+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-28T21:48+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-132 üçgen azaltma diff incelemesi"
-  },
-  {
-   "zaman": "2026-12-28T21:48+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "Model betiği incelemesi"
-  },
-  {
-   "zaman": "2026-12-28T21:48+03:00",
-   "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Bot ve birim testleri"
-  },
-  {
-   "zaman": "2026-12-28T21:48+03:00",
-   "ad": "Sanatçı",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-28T21:39+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi"
-  },
-  {
-   "zaman": "2026-12-28T20:27+03:00",
-   "ad": "Performanscı",
    "durum": "Boşta",
    "is": ""
   }
