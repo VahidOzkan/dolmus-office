@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T09:55+03:00",
+ "guncelleme": "2026-12-30T09:57+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-143 camur inceleme",
-   "zaman": "2026-12-30T09:55+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-30T09:57+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-30T09:57+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-30T09:55+03:00",
    "ad": "Kod İnceleyici",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-28T13:56+03:00",
    "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-28T13:54+03:00",
-   "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
   }
