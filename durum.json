@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T16:42+03:00",
+ "guncelleme": "2026-12-30T20:21+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -32,9 +32,9 @@
   {
    "id": "arayuz",
    "ad": "Arayüzcü",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-30T16:42+03:00"
+   "durum": "Çalışıyor",
+   "is": "Arayüz turu: görev seçimi",
+   "zaman": "2026-12-29T16:42+03:00"
   },
   {
    "id": "sanat",
@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-30T13:57+03:00"
+   "durum": "Çalışıyor",
+   "is": "Son değişiklikleri inceliyor",
+   "zaman": "2026-12-30T20:21+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-30T20:21+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "Son değişiklikleri inceliyor"
+  },
   {
    "zaman": "2026-12-30T16:42+03:00",
    "ad": "Arayüzcü",
@@ -419,12 +425,6 @@
    "ad": "Sanatçı",
    "durum": "Çalışıyor",
    "is": "Karakter modeli: üçgen bütçesi"
-  },
-  {
-   "zaman": "2026-12-29T09:38+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi"
   }
  ]
 }
