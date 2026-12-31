@@ -46,9 +46,9 @@
   {
    "id": "test",
    "ad": "Testçi",
-   "durum": "Çalışıyor",
-   "is": "Bot ve birim testleri",
-   "zaman": "2026-12-31T21:45+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2026-12-31T21:49+03:00"
   },
   {
    "id": "performans",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-31T21:49+03:00",
+   "ad": "Testçi",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2026-12-31T21:49+03:00",
    "ad": "Sanatçı",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-30T13:57+03:00",
    "ad": "Testçi",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-30T13:57+03:00",
-   "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
   }
