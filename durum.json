@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-31T20:27+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-145 3. parça incelemesi",
+   "zaman": "2026-12-31T21:45+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-31T21:45+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-145 3. parça incelemesi"
+  },
   {
    "zaman": "2026-12-31T21:45+03:00",
    "ad": "Sanatçı",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-30T10:10+03:00",
    "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-30T10:10+03:00",
-   "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
   }
