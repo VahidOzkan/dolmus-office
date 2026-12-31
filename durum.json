@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T09:49+03:00",
+ "guncelleme": "2026-12-31T09:50+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -61,11 +61,17 @@
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
-   "is": "T-145 kabin aksesuarları",
-   "zaman": "2026-12-31T09:49+03:00"
+   "is": "T-145-1 inceleme",
+   "zaman": "2026-12-31T09:50+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-31T09:50+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-145-1 inceleme"
+  },
   {
    "zaman": "2026-12-31T09:49+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-29T16:50+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-147 Garaj inceleme"
   }
  ]
 }
