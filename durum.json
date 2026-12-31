@@ -61,11 +61,17 @@
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
-   "is": "T-145 3. parça incelemesi",
+   "is": "T-145 3. parça kod incelemesi",
    "zaman": "2026-12-31T21:45+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2026-12-31T21:45+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-145 3. parça kod incelemesi"
+  },
   {
    "zaman": "2026-12-31T21:45+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-144 incelemesi"
-  },
-  {
-   "zaman": "2026-12-30T13:39+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Kalite kademeleri (T-144)"
   }
  ]
 }
