@@ -11,9 +11,9 @@
   {
    "id": "oyun-yonetmeni",
    "ad": "Oyun Yönetmeni",
-   "durum": "Bekliyor",
-   "is": "A-047 duman büyümesi kararı",
-   "zaman": "2027-01-01T09:50+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2027-01-01T09:52+03:00"
   },
   {
    "id": "mimar",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2027-01-01T09:52+03:00",
+   "ad": "Oyun Yönetmeni",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2027-01-01T09:52+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "Garaj önizlemesi"
-  },
-  {
-   "zaman": "2026-12-28T20:27+03:00",
-   "ad": "Performanscı",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
