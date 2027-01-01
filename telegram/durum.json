@@ -44,6 +44,14 @@
     "Şimdiki 3 kademe kalsın, elle seçim olmasın",
     "Yalnız 2 kademe: Düşük'te sadece sis ve yansıma kapansın, gölge kalsın"
    ]
+  },
+  {
+   "no": "A-047",
+   "metin": "Efektlerde toz ve egzoz dumanı için yazılmış 'büyüyerek dağılma' hiç çalışmıyormuş (şimdi bulundu, görünüm değişmesin diye kapalı tuttum). Açalım mı? Açılırsa duman küçük çıkıp büyüyerek dağılır.",
+   "secenekler": [
+    "Açılsın (öneri)",
+    "Kapalı kalsın, sabit boy"
+   ]
   }
  ]
 }
