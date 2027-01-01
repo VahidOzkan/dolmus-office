@@ -1,12 +1,12 @@
 {
- "guncelleme": "2027-01-01T13:57+03:00",
+ "guncelleme": "2027-01-01T13:58+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
    "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Oyun turu: görev seçimi",
-   "zaman": "2027-01-01T13:39+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2027-01-01T13:58+03:00"
   },
   {
    "id": "oyun-yonetmeni",
@@ -66,6 +66,12 @@
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2027-01-01T13:58+03:00",
+   "ad": "Koordinatör",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2027-01-01T13:57+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Sanatçı",
    "durum": "Çalışıyor",
    "is": "T-147 bina kiti birleştirme"
-  },
-  {
-   "zaman": "2026-12-30T21:39+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "T-147 bina çizim çağrısı"
   }
  ]
 }
