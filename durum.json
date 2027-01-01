@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-145 efekt incelemesi",
-   "zaman": "2027-01-01T09:45+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2027-01-01T09:52+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2027-01-01T09:52+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2027-01-01T09:52+03:00",
    "ad": "Testçi",
@@ -417,12 +423,6 @@
   {
    "zaman": "2026-12-28T20:27+03:00",
    "ad": "Performanscı",
-   "durum": "Boşta",
-   "is": ""
-  },
-  {
-   "zaman": "2026-12-28T20:27+03:00",
-   "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": ""
   }
