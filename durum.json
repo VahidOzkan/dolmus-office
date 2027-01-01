@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Boşta",
-   "is": "",
-   "zaman": "2026-12-31T21:49+03:00"
+   "durum": "Çalışıyor",
+   "is": "T-145 efekt incelemesi",
+   "zaman": "2027-01-01T09:45+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2027-01-01T09:45+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Çalışıyor",
+   "is": "T-145 efekt incelemesi"
+  },
   {
    "zaman": "2027-01-01T09:45+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-28T16:42+03:00",
-   "ad": "Arayüzcü",
-   "durum": "Çalışıyor",
-   "is": "Garaj önizlemesi 3B"
   }
  ]
 }
