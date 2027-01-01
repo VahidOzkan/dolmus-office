@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-145: inceleme",
-   "zaman": "2027-01-01T21:49+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2027-01-01T21:58+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2027-01-01T21:58+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2027-01-01T21:58+03:00",
    "ad": "Testçi",
@@ -419,12 +425,6 @@
    "ad": "Kod İnceleyici",
    "durum": "Çalışıyor",
    "is": "T-145-1 inceleme"
-  },
-  {
-   "zaman": "2026-12-31T09:49+03:00",
-   "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-145 kabin aksesuarları"
   }
  ]
 }
