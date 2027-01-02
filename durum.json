@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T13:51+03:00",
+ "guncelleme": "2027-01-02T13:53+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -60,12 +60,18 @@
   {
    "id": "kod-inceleyici",
    "ad": "Kod İnceleyici",
-   "durum": "Çalışıyor",
-   "is": "T-139 korkuluk kod inceleme",
-   "zaman": "2027-01-02T13:51+03:00"
+   "durum": "Boşta",
+   "is": "",
+   "zaman": "2027-01-02T13:53+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2027-01-02T13:53+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2027-01-02T13:51+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Koordinatör",
    "durum": "Boşta",
    "is": ""
-  },
-  {
-   "zaman": "2026-12-31T13:54+03:00",
-   "ad": "Koordinatör",
-   "durum": "Çalışıyor",
-   "is": "Tur sonu: commit ve özet"
   }
  ]
 }
