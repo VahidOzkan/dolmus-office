@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T13:53+03:00",
+ "guncelleme": "2027-01-02T14:01+03:00",
  "ajanlar": [
   {
    "id": "koordinator",
@@ -62,10 +62,16 @@
    "ad": "Kod İnceleyici",
    "durum": "Boşta",
    "is": "",
-   "zaman": "2027-01-02T13:53+03:00"
+   "zaman": "2027-01-02T14:01+03:00"
   }
  ],
  "olaylar": [
+  {
+   "zaman": "2027-01-02T14:01+03:00",
+   "ad": "Kod İnceleyici",
+   "durum": "Boşta",
+   "is": ""
+  },
   {
    "zaman": "2027-01-02T13:53+03:00",
    "ad": "Kod İnceleyici",
@@ -419,12 +425,6 @@
    "ad": "Arayüzcü",
    "durum": "Çalışıyor",
    "is": "Garaj önizlemesi: kalite kademesi"
-  },
-  {
-   "zaman": "2026-12-31T13:54+03:00",
-   "ad": "Koordinatör",
-   "durum": "Boşta",
-   "is": ""
   }
  ]
 }
